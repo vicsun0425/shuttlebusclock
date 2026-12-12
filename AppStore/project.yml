@@ -1,0 +1,190 @@
+name: XiaoChaiStationGuard
+options:
+  deploymentTarget:
+    iOS: 17.0
+    # watchOS 10.0 在 watchOS 26+ 模拟器/设备上会被拒绝安装
+    # （提示 Needs to Be Updated）—— 提到 11.0，覆盖主流在用设备
+    watchOS: 11.0
+  defaultDebugLevel: error
+
+settings:
+  base:
+    SWIFT_VERSION: 5.0
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: C4QUN943Q9
+    MARKETING_VERSION: 1.1
+    CURRENT_PROJECT_VERSION: 8
+    # Xcode 27 (Swift 6.4) 不会自动把 Swift 宏插件路径传给编译器，
+    # 导致 @State / @Model 等宏报 "produced malformed response"。
+    # 显式注入插件路径后宏才能展开。Xcode 16/26 上传这两个 -plugin-path 也无害。
+    OTHER_SWIFT_FLAGS: "$(inherited) -plugin-path /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins"
+
+targets:
+  XiaoChaiStationGuard:
+    type: application
+    platform: iOS
+    sources:
+      - path: iOS
+        excludes:
+          # 注意：这里不要排除 Resources/*.mp4 —— xcodegen 的路径排除对
+          # resources 里显式登记的文件同样生效，会导致视频不进 bundle。
+          # 改为只挡 gif/mov，防止误加不支持的格式。
+          - Resources/*.gif
+          - Resources/*.mov
+      - path: Shared
+      - path: Assets.xcassets
+      # 柴犬缩略图（与 Widget 扩展共用同一份小尺寸资源）
+      # 主 App 也需要 —— 诊断面板的「预览锁屏卡片」用的是同一套视图代码
+      - path: Widget/Assets.xcassets
+        buildPhase: resources
+    resources:
+      # 到站提示音（三音阶 C5-E5-G5-C6，合成生成，无版权问题）
+      # 短版：持续提醒服务循环播放它，直到用户关闭
+      - path: iOS/Resources/arrival_alert.caf
+      # 长版 30 秒：挂在通知上用。iOS 通知音频上限 30 秒，
+      # 兜底通知（App 不运行，只能靠通知本身）需要响满这么久才叫得醒人
+      - path: iOS/Resources/arrival_alert_long.caf
+      # 保活音频（-50dBFS，人耳听不到）：用户关闭铃声时维持音频管线，
+      # 让 App 在后台不被挂起，震动才能持续
+      - path: iOS/Resources/keepalive.caf
+      # ⚠️ mascot_alert.jpg / mascot_sleeping.jpg 已于 2026-12-01 删除：
+      # 它们是**趴卧闭眼 + 深褐眉斑**的旧素材，与定稿（A1/A6/A7/A8 坐姿·浅奶油橘眉斑）不符，
+      # 且已无任何代码引用（静态兜底一律改用各自的 poster）。
+      # 保留它们只会让人误以为还能用 —— 换素材时反而可能又引用回来。
+      # A1 守望待机循环片（960x960 / 10.04s / 无音轨）
+      - path: iOS/Resources/mascot_A1.mp4
+      # A1 首帧，作为视频淡入前的静态兜底图（与视频同构图，避免闪旧形象）
+      - path: iOS/Resources/mascot_A1_poster.jpg
+      # A7 陪伴中循环片（960x960 / 10s / 无音轨，坐姿·活泼摇尾·直视观众）
+      - path: iOS/Resources/mascot_A7.mp4
+      # A7 首帧，作为视频淡入前的静态兜底图
+      - path: iOS/Resources/mascot_A7_poster.jpg
+      # A8 快到站（循环片，960x960 / 10s / 无音轨，坐姿·警觉期待）
+      - path: iOS/Resources/mascot_A8.mp4
+      # A8 首帧，作为视频淡入前的静态兜底图
+      - path: iOS/Resources/mascot_A8_poster.jpg
+      # A6 开心确认（循环片，10s）
+      - path: iOS/Resources/mascot_A6.mp4
+      - path: iOS/Resources/mascot_A6_poster.jpg
+    dependencies:
+      - target: XiaoChaiStationGuardWidget
+      # ⚠️ 必须依赖 Watch target，否则 Watch App **不会被打包进 iOS 归档** ——
+      # 实测 Archive 出来只有 .appex（Widget），没有 Watch App，
+      # 结果 TestFlight 装到 iPhone 上的版本**不带 Watch 端**，
+      # 用户在 Apple Watch 上根本装不了这个 App。
+      - target: XiaoChaiStationGuardWatch
+    scheme:
+      testTargets:
+        - XiaoChaiStationGuardUITests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.vic.xiaochai.guard
+        # 内部产物名保持 ASCII：.app 包名与可执行文件名都会用它，
+        # 中文会在构建路径、CI、脚本处理上带来编码隐患。
+        # 用户看到的名字由 InfoPlist.strings 的 CFBundleDisplayName 决定（四语言），与此无关。
+        PRODUCT_NAME: XiaoChaiStationGuard
+        # iPhone-only：上架时 ASC 强制要求 13" iPad 截图，砍掉 iPad 支持省掉这轮
+        TARGETED_DEVICE_FAMILY: "1"
+        INFOPLIST_FILE: iOS/Info.plist
+        SUPPORTED_PLATFORMS: iphonesimulator iphoneos
+      configs:
+        Debug:
+          # MAIN_APP：Shared/ArrivalLiveActivityIntents.swift 用它隔离
+          # 只有主 App 才有的单例（Widget 进程编译同一文件时必须跳过）。
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: "DEBUG MAIN_APP"
+        Release:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: MAIN_APP
+      # App 图标：1024 营销图（含 iOS 18+ 深色/着色变体所需的单色适配）
+      ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+
+  XiaoChaiStationGuardUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: UITests
+    dependencies:
+      - target: XiaoChaiStationGuard
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.vic.xiaochai.guard.uitests
+        TEST_TARGET_NAME: XiaoChaiStationGuard
+        GENERATE_INFOPLIST_FILE: YES
+        # ⚠️ **不要设 DEVELOPMENT_TEAM** ——
+        # 设了之后，UI 测试 Runner 会带正式签名，
+        # 于是**每次在真机上跑 UI 测试，都会往手机上装一个 App**
+        # （XiaoChaiStationGuardUITests-Runner），而且不会被自动清理。
+        # 用户手机桌面会多出一个没图标的测试 App。
+        #
+        # UI 测试只在**模拟器**上跑（模拟器不校验签名，不需要 team）。
+        # 真机验证走「手动装 Release/Debug 版 + 人工测试」，
+        # 不用自动化 —— 见 BusAlarm/今晚测试清单.md。
+        CODE_SIGN_STYLE: Automatic
+
+  XiaoChaiStationGuardWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: Widget
+      - path: Shared
+      # ⚠️ Shared/AppPalette.swift **不能**进 Widget target：
+      # 它依赖 MascotState / DistanceActivityAttributes，
+      # 而 Widget 自己也有这些定义 → 同一 target 里出现重复/循环依赖，
+      # Swift 在 arm64 下类型推断直接超时。
+      # Widget 只需要基础色，用零依赖的 ThemeColors 就够。
+      # （Shared/ 整个目录都进 Widget target）
+      # Shared/ 里的锁屏卡片视图（主 App 与 Widget 共用同一份实现）
+      # 柴犬静态姿势图：Live Activity 不能播视频（Apple 限制），
+      # 只能换静态图 + 过渡动画，所以 Widget 需要自带一套 poster 资源。
+      # ⚠️ 必须走 **Asset Catalog**，不能用散装 jpg：
+      # SwiftUI 的 `Image("name")` 走 asset catalog 查找，
+      # 散装文件找不到 → 灵动岛渲染成空白。
+      - path: Widget/Assets.xcassets
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.vic.xiaochai.guard.widget
+        INFOPLIST_FILE: Widget/Info.plist
+        # WIDGET_EXTENSION：Shared/LiveActivityCardViews.swift 用它隔离
+        # `widgetURL`（WidgetKit API，主 App target 没有 import WidgetKit，
+        # 直接调用会编译失败）。主 App 是深链的「接收方」，
+        # Widget 侧才是「发起方」。
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: WIDGET_EXTENSION
+
+  XiaoChaiStationGuardWatch:
+    type: application
+    platform: watchOS
+    sources:
+      - path: Watch
+      # Shared/ThemeColors.swift：手表端与主 App / Widget 共用同一套主题基础色。
+      # ⚠️ 之前手表端自己写死 .orange、自己定义 Color.hex —— 于是
+      # 「同一个琥珀色」在手表上变成了系统橙，和 App 对不上。
+      # 共享同一份定义后不可能再分叉。
+      #
+      # ⚠️ 这里**只能用 ThemeColors**，不能用 AppPalette：
+      # AppPalette 依赖 MascotState / DistanceActivityAttributes（后者要 ActivityKit），
+      # watchOS 上编不了。ThemeColors 零依赖，三端通用。
+      - path: Shared/ThemeColors.swift
+      # iOS/*.lproj：**与 iPhone 侧共用同一套本地化资源**。
+      #
+      # ⚠️ 之前手表有自己独立的 `Watch/*.lproj`（一整套副本）——
+      # 于是改 iPhone 的文案不会同步到手表，手表还挂着
+      # 「Hachi在打盹」「替你盯着距离」这些早就改掉的旧文案。
+      # 两套副本迟早会分叉，删掉手表那份、统一用 iOS 的。
+      - path: iOS/zh-Hans.lproj
+        buildPhase: resources
+      - path: iOS/en.lproj
+        buildPhase: resources
+      - path: iOS/ja.lproj
+        buildPhase: resources
+      - path: iOS/ko.lproj
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.vic.xiaochai.guard.watch
+        # ⚠️ 必须在 target 上单独设：顶层的 deploymentTarget.watchOS 不生效于
+        # watchOS application target，结果产物 MinimumOSVersion 还是 10.0，
+        # 装到 watchOS 26+ 模拟器/设备上会被拒绝（"Needs to Be Updated"）。
+        WATCHOS_DEPLOYMENT_TARGET: "11.0"
+        # 同 iOS：产物名保持 ASCII，显示名由 InfoPlist.strings 决定
+        PRODUCT_NAME: XiaoChaiStationGuardWatch
+        INFOPLIST_FILE: Watch/Info.plist

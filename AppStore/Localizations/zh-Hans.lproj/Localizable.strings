@@ -1,0 +1,120 @@
+/* App 名称与通用 */
+"app.name" = "小柴守站";
+"tab.destinations" = "目的地";
+"tab.settings" = "设置";
+
+/* 首页 */
+"home.title" = "我的通勤";
+"home.subtitle" = "睡过站？让Hachi叫醒你";
+"home.myDestinations" = "我的目的地";
+"home.add" = "添加";
+"home.addDestination" = "添加目的地";
+"home.guarding" = "个目的地在守护中";
+"home.allDay" = "全天提醒";
+
+/* Hachi状态 */
+"mascot.ready" = "Hachi已就绪，上车就交给你啦";
+"mascot.riding" = "Hachi在打盹，替你盯着距离";
+"mascot.approaching" = "Hachi醒啦！准备好下车";
+"mascot.arrived" = "平安到达，Hachi松了口气";
+"badge.ready" = "待命中";
+"badge.riding" = "守护中";
+"badge.approaching" = "快到站";
+"badge.arrived" = "已到达";
+"mascot.accessibility" = "Hachi状态：%@";
+
+/* 星期 */
+"weekday.everyday" = "每天";
+"weekday.weekdays" = "工作日";
+"weekday.none" = "未选择";
+"weekday.prefix" = "周";
+
+/* 提醒模式 */
+"mode.strongOnly" = "一次提醒";
+"mode.strongOnly.sub" = "到达设定距离时提醒一次";
+
+/* 添加页 */
+"add.title" = "添加目的地";
+"add.editTitle" = "编辑目的地";
+"add.cancel" = "取消";
+"add.dragMap" = "拖动地图可微调位置";
+"add.searchPlaceholder" = "搜索地点或地址，如「望江路站」";
+"add.searchNoResult" = "没有找到相关地点";
+"add.name" = "名称";
+"add.namePlaceholder" = "家 / 公司 / 学校";
+"add.address" = "地址";
+"add.addressPlaceholder" = "搜索选中后自动填写，可手动修改";
+"add.icon" = "图标";
+"add.alertMode" = "提醒模式";
+"add.triggerDistance" = "触发距离";
+"add.destination" = "目的地";
+"add.timeWindow" = "提醒时段";
+"add.onlyInWindow" = "只在设定时段提醒";
+"add.start" = "开始";
+"add.end" = "结束";
+"add.to" = "至";
+"add.repeat" = "重复";
+"add.fallback" = "时间兜底";
+"add.fallback.desc" = "地铁无信号时，到点也提醒一次";
+"add.minutesEarlier" = "提前";
+"add.minutes" = "分钟";
+"add.save" = "添加目的地";
+"add.saveEdit" = "保存修改";
+"add.unnamed" = "未命名";
+
+/* 设置页 */
+"settings.title" = "设置";
+"settings.alert" = "提醒";
+"settings.vibration" = "震动强度";
+"settings.soundAssist" = "铃声辅助";
+"settings.fallback" = "时间兜底";
+"settings.fallback.desc" = "地铁隧道定位失效时，到点仍提醒";
+"settings.accessibility" = "无障碍";
+"settings.bigText" = "超大字号提醒";
+"settings.permissions" = "权限";
+"settings.location" = "定位";
+"settings.notification" = "通知";
+"settings.watch" = "手表";
+"settings.connected" = "已连接";
+"settings.notConnected" = "未连接";
+"settings.alwaysLocation" = "开启「始终定位」以启用后台提醒";
+"settings.location.always" = "始终允许";
+"settings.location.inUse" = "仅使用期间";
+"settings.location.off" = "未开启";
+"settings.on" = "已开启";
+"settings.footer" = "完全免费 · 纯本地运行 · 无需账号";
+
+/* 全屏提醒 */
+"alarm.title" = "Hachi叫你下车";
+"alarm.close" = "关闭提醒";
+"alarm.getOff" = "快到了，准备下车";
+"alarm.distanceTo" = "距离目的地";
+"alarm.vibrating" = "持续震动中";
+"alarm.paused" = "已暂停震动";
+"alarm.vibrate" = "震动";
+"alarm.hint" = "准备好下车 · 别睡过站";
+"alarm.swipeClose" = "上滑关闭提醒";
+"alarm.snooze" = "5 分钟后再提醒";
+"alarm.announcement" = "快到站，请准备下车，距离目的地 %@ 公里";
+"alarm.accessibility.distance" = "距离目的地 %.1f 公里";
+
+/* 兜底通知 */
+"fallback.title" = "Hachi提醒：该下车了吗？";
+"fallback.body" = "到%@的时间快到了，如果还在车上，准备下车啦";
+
+/* 手表 */
+"watch.title" = "Hachi叫你下车";
+"watch.distanceTo" = "距离目的地";
+"watch.vibrating" = "持续震动中";
+"watch.gotIt" = "知道了";
+"watch.standby" = "Hachi在打盹";
+"watch.standby.sub" = "替你盯着距离";
+
+/* 灵动岛 */
+"live.remaining" = "距 %@ 还有";
+"live.compact" = "距目的地";
+"demo.destination" = "示例：望江路站";
+"demo.destination.address" = "上海市黄浦区望江路（演示数据）";
+"add.fallback.willFireAt" = "将在 %@ 提醒一次";
+"add.alertDistance" = "提醒距离";
+"add.alertDistance.hint" = "想早点下车就把距离调大，例如 3km";

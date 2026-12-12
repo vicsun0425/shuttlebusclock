@@ -1,0 +1,235 @@
+/* 앱 이름 및 공통 */
+"app.name" = "Hachi Stop";
+
+/* 홈 */
+"home.title" = "Hachi Stop";
+"home.subtitle" = "곧 도착? 시바가 깨워드릴게요";
+"home.myDestinations" = "내 정류장";
+"home.add" = "추가";
+"home.addDestination" = "정류장 추가";
+"home.guarding" = "개 정류장과 동행 중";
+"home.allDay" = "종일 알림";
+
+/* Hachi 상태 */
+"mascot.ready" = "시바 준비 완료,\n출발은 맡겨";
+"mascot.riding" = "Hachi가 함께하며,\n끝까지 함께할게요";
+"mascot.approaching" = "시바가 깼어요! 곧 도착해요";
+"mascot.arrived" = "안전하게 도착. Hachi도 안심했어요";
+"badge.ready" = "대기 중";
+"badge.riding" = "동행 중";
+"badge.approaching" = "곧 도착";
+"badge.arrived" = "도착 완료";
+"mascot.accessibility" = "Hachi 상태: %@";
+
+/* 요일 */
+"weekday.everyday" = "매일";
+"weekday.weekdays" = "평일";
+"weekday.none" = "선택 안 함";
+"weekday.prefix" = "";
+
+/* 알림 모드 */
+
+/* 추가 화면 */
+"mode.strongOnly" = "한 번만 알림";
+"mode.strongOnly.sub" = "설정한 거리에서 한 번만 알려드려요";
+"add.alertMode.each.desc" = "도착할 때마다 알립니다. 떠났다 돌아와도 다시 알립니다. 지하철 왕복에 적합합니다.";
+"add.alertMode.once.desc" = "오늘 한 번만 알립니다. 떠났다 돌아와도 다시 울리지 않습니다. 편도 이동에 적합합니다.";
+"add.alertMode.each" = "매번 알림";
+"add.alertMode.once" = "한 번만";
+"add.alertMode" = "알림 방식";
+"add.title" = "정류장 추가";
+"add.editTitle" = "정류장 편집";
+"add.dragMap" = "지도를 움직여 위치 미세 조정";
+"add.searchPlaceholder" = "장소 또는 주소 검색";
+"add.searchNoResult" = "일치하는 장소가 없습니다";
+"add.name" = "이름";
+"add.namePlaceholder" = "집 / 회사 / 학교";
+"add.icon" = "아이콘";
+"add.triggerDistance" = "알림 거리";
+"add.timeWindow" = "알림 시간대";
+"add.onlyInWindow" = "이 시간대에만 알림 (시간대 외에는 잠금 화면에 표시 안 함)";
+"add.start" = "시작";
+"add.end" = "종료";
+"add.to" = "~";
+"add.repeat" = "반복";
+"add.fallback" = "시간 백업";
+"add.fallback.desc" = "위치 신호가 약하거나 없어도 예정 시간에 한 번 알려드려요";
+"add.minutesEarlier" = "";
+"add.minutes" = "분 전";
+"add.save" = "정류장 추가";
+"add.saveEdit" = "변경 저장";
+"add.unnamed" = "이름 없음";
+
+/* 설정 */
+"settings.title" = "설정";
+"settings.alert" = "알림";
+"settings.vibration" = "진동 강도";
+"settings.soundAssist" = "지속 벨소리";
+"settings.fallback" = "시간 백업";
+"settings.fallback.desc" = "위치 정보가 일시적으로 unavailable 해도 예정 시간에 알려드려요";
+"settings.accessibility" = "접근성";
+"settings.permissions" = "권한";
+"settings.location" = "위치";
+"settings.notification" = "알림";
+"settings.alwaysLocation" = "백그라운드 알림을 위해 '항상' 허용";
+"settings.location.always" = "항상 허용";
+"settings.location.inUse" = "사용 중에만";
+"settings.location.off" = "꺼짐";
+"settings.on" = "켜짐";
+"settings.footer" = "완전 무료 · 전부 로컬 · 계정 불필요";
+
+/* 전체 화면 알림 */
+"alarm.title" = "시바가 말해요: 이제 출발해요";
+"alarm.close" = "알림 닫기";
+"alarm.getOff" = "곧 도착해요";
+"alarm.distanceTo" = "목적지까지";
+"alarm.vibrating" = "진동 중";
+"alarm.vibrate" = "진동";
+"alarm.hint" = "곧 도착 · 너무 자지 마세요";
+"alarm.snooze" = "5분 후 다시 알림";
+"alarm.announcement" = "곧 도착합니다. 목적지까지 %@ km";
+"alarm.accessibility.distance" = "목적지까지 %.1f 킬로미터";
+
+/* 백업 알림 */
+"fallback.title" = "시바: 이제 출발할까요?";
+"fallback.body" = "%@에 도착할 시간이 가까워요. 출발 준비하세요";
+
+/* Watch */
+"watch.title" = "이제 출발해요";
+"watch.distanceTo" = "목적지까지";
+"watch.vibrating" = "진동 중";
+"watch.gotIt" = "알았어요";
+"watch.standby" = "Hachi가 기다리고 있어요";
+"watch.standby.sub" = "끝까지 함께할게요";
+
+/* Live Activity */
+"demo.destination" = "샘플: 난강역";
+"demo.destination.address" = "상하이시 황푸구 왕강로 (데모 데이터)";
+"add.fallback.willFireAt" = "%@ 에 한 번 알림";
+"add.alertDistance" = "알림 거리";
+"add.alertDistance.hint" = "더 일찍 알림을 받으려면 거리를 늘리세요. 예: 3km";
+"add.selectedLocation" = "선택한 위치";
+"add.address.resolving" = "위치 이름을 가져오는 중…";
+"add.address.hint" = "위치는 위 지도에서 정해집니다. 지도를 끌거나 장소를 검색하면 주소가 자동으로 갱신됩니다.";
+"settings.language" = "언어";
+"km" = "km";
+"settings.readabilityMode" = "배려 모드";
+"settings.readabilityMode.on" = "켜짐: 큰 글자 화면, 간편한 조작, 터치 영역 확대";
+"settings.readabilityMode.off" = "꺼짐";
+"settings.openHint" = "설정 열기";
+"home.editHint" = "두 번 눌러 편집";
+"common.on" = "켬";
+"common.off" = "꺼짐";
+"home.stateHint" = "두 번 눌러 상태 전환";
+"add.clearSearch" = "검색어 지우기";
+"lang.system" = "시스템 설정 따르기";
+"weekday.label.1" = "월";
+"weekday.label.2" = "화";
+"weekday.label.3" = "수";
+"weekday.label.4" = "목";
+"weekday.label.5" = "금";
+"weekday.label.6" = "토";
+"weekday.label.7" = "일";
+"weekday.separator" = ", ";
+"diag.title" = "진단";
+"diag.open" = "진단 패널 열기";
+"diag.footer" = "도착 알림은 아래 항목이 모두 정상이어야 합니다. ❌ 항목이 문제입니다.";
+"diag.destinations" = "내 목적지";
+"diag.destDetail" = "강한 %.1f km · 약한 %.1f km";
+"diag.openSettings" = "설정 열기";
+"diag.reschedule" = "예비 알림 다시 예약";
+"diag.loc.always" = "항상 허용 ✅";
+"diag.loc.whenInUse" = "사용 중 ⚠️";
+"diag.loc.denied" = "거부됨 ❌";
+"diag.loc.restricted" = "제한됨 ❌";
+"diag.loc.notDetermined" = "미결정 ❌";
+"diag.loc.unknown" = "알 수 없음";
+"diag.notif.allowed" = "허용됨 ✅";
+"diag.notif.provisional" = "임시 ⚠️";
+"diag.notif.ephemeral" = "임시";
+"diag.pos.none" = "미취득 ❌";
+"diag.pos.ok" = "취득됨 (%d초 전)";
+"diag.live.on" = "실행 중（%@）✅";
+"diag.live.off" = "미실행 (목적지 없음 또는 비활성)";
+"diag.dest.on" = "활성";
+"diag.dest.off" = "비활성";
+"diag.pendingNext" = "다음 실행: %02d:%02d";
+"diag.none" = "—";
+"diag.row.loc" = "위치 권한";
+"diag.row.regions" = "등록된 지오펜스";
+"diag.row.notif" = "알림 권한";
+"diag.row.pending" = "예약된 알림";
+"diag.row.pos" = "현재 위치";
+"diag.row.live" = "실시간 활동";
+"diag.testSection" = "지금 테스트";
+"diag.testFooter" = "도착 알림을 즉시 발생시킵니다(동일한 알림·진동 경로). 실제로 이동할 필요가 없습니다.";
+"diag.testNow" = "도착 알림 테스트";
+"diag.testOK" = "발생됨 — 진동과 배너를 확인하세요";
+"diag.testFail" = "실패 — 위의 '알림 권한'이 허용되었는지 확인하세요";
+"diag.testDefaultName" = "테스트 목적지";
+"diag.regionMismatch" = "지오펜스 수 불일치";
+"diag.regionFail.coord" = "좌표가 잘못되었거나 시스템 한도 초과";
+"diag.regionFail.perm" = "위치 권한이 '항상'이 아니면 등록되지 않음";
+"diag.row.persistent" = "지속 알림";
+"diag.persistent.on" = "재생 중: %@";
+"diag.persistent.off" = "대기 중";
+"diag.stopPersistent" = "지속 알림 중지";
+"settings.vibrationDesc" = "도착 후 '확인'을 누를 때까지 진동합니다";
+"settings.soundAssistDesc" = "도착 후 '확인'을 누를 때까지 알림음을 반복합니다. 무음 상태에서도 재생됩니다.";
+"diag.persistent.stopped" = "지속 알림을 수동으로 중지했습니다";
+"diag.row.sound" = "도착 알림음";
+"diag.row.vibration" = "진동 강도";
+"diag.sound.on" = "켜짐";
+"diag.sound.off" = "꺼짐 (도착 시 진동만)";
+"diag.vibration.level" = "%d%%";
+"live.sub.riding" = "시바가 끝까지 곁에 있어요";
+"live.sub.approaching" = "시바가 고개를 들었어요, 곧 도착해요";
+"live.sub.arrived" = "무사 도착, 시바도 한숨 돌림";
+"live.sub.remaining" = "앞으로 %@ km! 같이 가요";
+"diag.previewCard" = "잠금 화면 카드 미리보기";
+"diag.previewTitle" = "잠금 화면 카드 미리보기";
+"common.done" = "완료";
+
+"add.fallback.needWindow" = "먼저 시간대를 켜세요 (폴백은 시간대 종료 시각을 기준으로 울려요)";
+
+/* 케어 모드 (큰 카드 화면) */
+"care.title" = "배려 모드";
+"care.status" = "현재 상태";
+"care.step" = "%d단계, 총 %d단계";
+"care.next" = "다음";
+"care.back" = "이전";
+"care.step.location" = "위치 선택";
+"care.step.name" = "이름 짓기";
+"care.step.distance" = "알림 거리";
+"care.step.window" = "시간대";
+"care.window.hint" = "켜면 설정한 시간에만 알립니다. 끄면 하루 종일 알립니다.";
+"care.quick.home" = "집";
+"care.quick.work" = "회사";
+"care.quick.school" = "학교";
+"care.pickDistance" = "몇 킬로미터 전에 알릴까요?";
+"care.allDay" = "하루 종일";
+"care.onlyWindow" = "설정한 시간에만 알림";
+"care.switch.on" = "켬";
+"care.switch.off" = "꺼짐";
+"care.switch.hint" = "두 번 탭하여 전환";
+"care.window.effectOff" = "현재: 종일 알림";
+"care.window.effectOn" = "현재: %@ 만";
+"care.repeatDays" = "반복";
+"care.enabled" = "켜짐";
+"care.disabled" = "꺼짐";
+"care.arrived" = "도착했습니다";
+"care.ringSettings" = "소리 및 진동";
+"care.ring" = "소리";
+"care.vibration" = "진동";
+"care.level.weak" = "약";
+"care.level.mid" = "보통";
+"care.level.strong" = "강";
+"care.gotIt" = "알았어요";
+"care.later" = "5분 후 다시 알림";
+"care.empty" = "목적지가 없습니다";
+"care.emptyHint" = "아래 버튼을 눌러 첫 목적지를 추가하세요";
+"care.edit" = "목적지 수정";
+"common.delete" = "삭제";
+"common.cancel" = "취소";
+"dest.deleteConfirm" = "삭제하면 이 목적지의 알림이 중지됩니다. 삭제하시겠습니까?";
+"dest.deleteButton" = "이 목적지 삭제";

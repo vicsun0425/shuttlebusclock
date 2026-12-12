@@ -1,0 +1,235 @@
+/* App name and common */
+"app.name" = "Hachi Stop";
+
+/* Home */
+"home.title" = "Hachi Stop";
+"home.subtitle" = "Almost there? Let Hachi wake you up";
+"home.myDestinations" = "My Stops";
+"home.add" = "Add";
+"home.addDestination" = "Add stop";
+"home.guarding" = "stops on your journey";
+"home.allDay" = "All-day alert";
+
+/* Mascot states */
+"mascot.ready" = "Hachi is ready,\nyou're covered";
+"mascot.riding" = "Hachi's right there with you,\nall the way to the stop";
+"mascot.approaching" = "Hachi's up! Almost there";
+"mascot.arrived" = "Safe arrival. Hachi can relax now";
+"badge.ready" = "Standby";
+"badge.riding" = "With you";
+"badge.approaching" = "Almost there";
+"badge.arrived" = "Arrived";
+"mascot.accessibility" = "Hachi status: %@";
+
+/* Weekdays */
+"weekday.everyday" = "Every day";
+"weekday.weekdays" = "Weekdays";
+"weekday.none" = "None";
+"weekday.prefix" = "";
+
+/* Alert modes */
+
+/* Add screen */
+"mode.strongOnly" = "Alert once";
+"mode.strongOnly.sub" = "Alerts once when you reach the distance";
+"add.alertMode.each.desc" = "Alerts every time you arrive, including after you leave and come back. Good for round trips by subway.";
+"add.alertMode.once.desc" = "Alerts just once today — leaving and returning won't trigger it again. Good for a one-way trip.";
+"add.alertMode.each" = "Every arrival";
+"add.alertMode.once" = "Once";
+"add.alertMode" = "Alert style";
+"add.title" = "Add stop";
+"add.editTitle" = "Edit stop";
+"add.dragMap" = "Drag map to fine-tune the spot";
+"add.searchPlaceholder" = "Search place or address";
+"add.searchNoResult" = "No matching places found";
+"add.name" = "Name";
+"add.namePlaceholder" = "Home / Work / School";
+"add.icon" = "Icon";
+"add.triggerDistance" = "Trigger distance";
+"add.timeWindow" = "Alert window";
+"add.onlyInWindow" = "Only during this window (no lock screen display outside it)";
+"add.start" = "Start";
+"add.end" = "End";
+"add.to" = "to";
+"add.repeat" = "Repeat";
+"add.fallback" = "Time fallback";
+"add.fallback.desc" = "Reminds you once at the scheduled time, even if the location signal is weak or unavailable";
+"add.minutesEarlier" = "Earlier";
+"add.minutes" = "min";
+"add.save" = "Add stop";
+"add.saveEdit" = "Save changes";
+"add.unnamed" = "Untitled";
+
+/* Settings */
+"settings.title" = "Settings";
+"settings.alert" = "Alerts";
+"settings.vibration" = "Vibration intensity";
+"settings.soundAssist" = "Continuous ringing";
+"settings.fallback" = "Time fallback";
+"settings.fallback.desc" = "Still reminds you at the scheduled time when location is temporarily unavailable";
+"settings.accessibility" = "Accessibility";
+"settings.permissions" = "Permissions";
+"settings.location" = "Location";
+"settings.notification" = "Notifications";
+"settings.alwaysLocation" = "Enable \"Always\" location for background alerts";
+"settings.location.always" = "Always";
+"settings.location.inUse" = "While in use";
+"settings.location.off" = "Off";
+"settings.on" = "On";
+"settings.footer" = "Completely free · Fully local · No account needed";
+
+/* Full-screen alarm */
+"alarm.title" = "Hachi says: time to head out";
+"alarm.close" = "Close alert";
+"alarm.getOff" = "Almost there";
+"alarm.distanceTo" = "Distance to destination";
+"alarm.vibrating" = "Vibrating continuously";
+"alarm.vibrate" = "Vibrate";
+"alarm.hint" = "Almost there · don't oversleep";
+"alarm.snooze" = "Remind me in 5 min";
+"alarm.announcement" = "Almost there, %@ km to your destination";
+"alarm.accessibility.distance" = "%.1f kilometers to destination";
+
+/* Fallback notification */
+"fallback.title" = "Hachi: time to head out?";
+"fallback.body" = "You'll arrive at %@ soon. Time to head out";
+
+/* Watch */
+"watch.title" = "Time to go";
+"watch.distanceTo" = "To destination";
+"watch.vibrating" = "Vibrating";
+"watch.gotIt" = "Got it";
+"watch.standby" = "Hachi is waiting";
+"watch.standby.sub" = "With you all the way";
+
+/* Live Activity */
+"demo.destination" = "Sample: Riverside Station";
+"demo.destination.address" = "Wangjiang Road, Huangpu, Shanghai (demo data)";
+"add.fallback.willFireAt" = "Will remind once at %@";
+"add.alertDistance" = "Alert distance";
+"add.alertDistance.hint" = "Set a bigger distance to be reminded earlier, e.g. 3km";
+"add.selectedLocation" = "Selected location";
+"add.address.resolving" = "Getting place name…";
+"add.address.hint" = "Location comes from the map above: drag the map or search a place to change it, and the address updates automatically.";
+"settings.language" = "Language";
+"km" = "km";
+"settings.readabilityMode" = "Care Mode";
+"settings.readabilityMode.on" = "On: large-type interface, simplified flow, bigger tap targets";
+"settings.readabilityMode.off" = "Off";
+"settings.openHint" = "Opens settings";
+"home.editHint" = "Double tap to edit";
+"common.on" = "On";
+"common.off" = "Off";
+"home.stateHint" = "Double tap to switch state";
+"add.clearSearch" = "Clear search";
+"lang.system" = "System";
+"weekday.label.1" = "Mon";
+"weekday.label.2" = "Tue";
+"weekday.label.3" = "Wed";
+"weekday.label.4" = "Thu";
+"weekday.label.5" = "Fri";
+"weekday.label.6" = "Sat";
+"weekday.label.7" = "Sun";
+"weekday.separator" = ", ";
+"diag.title" = "Diagnostics";
+"diag.open" = "Open diagnostics";
+"diag.footer" = "Arrival alerts need every step below to be OK. Any ❌ marks where the problem is.";
+"diag.destinations" = "My destinations";
+"diag.destDetail" = "Strong %.1f km · Weak %.1f km";
+"diag.openSettings" = "Open Settings";
+"diag.reschedule" = "Reschedule fallback notifications";
+"diag.loc.always" = "Always ✅";
+"diag.loc.whenInUse" = "While Using ⚠️";
+"diag.loc.denied" = "Denied ❌";
+"diag.loc.restricted" = "Restricted ❌";
+"diag.loc.notDetermined" = "Not determined ❌";
+"diag.loc.unknown" = "Unknown";
+"diag.notif.allowed" = "Allowed ✅";
+"diag.notif.provisional" = "Provisional ⚠️";
+"diag.notif.ephemeral" = "Ephemeral";
+"diag.pos.none" = "No location yet ❌";
+"diag.pos.ok" = "Located (%ds ago)";
+"diag.live.on" = "Running (%@) ✅";
+"diag.live.off" = "Not started (no destination or disabled)";
+"diag.dest.on" = "Enabled";
+"diag.dest.off" = "Disabled";
+"diag.pendingNext" = "Next fire: %02d:%02d";
+"diag.none" = "—";
+"diag.row.loc" = "Location permission";
+"diag.row.regions" = "Registered geofences";
+"diag.row.notif" = "Notification permission";
+"diag.row.pending" = "Scheduled notifications";
+"diag.row.pos" = "Live location";
+"diag.row.live" = "Live Activity";
+"diag.testSection" = "Test now";
+"diag.testFooter" = "Triggers an arrival alert instantly (same notification and vibration path) — no need to walk there.";
+"diag.testNow" = "Test arrival alert now";
+"diag.testOK" = "Triggered — check for vibration and banner";
+"diag.testFail" = "Failed — check whether notification permission is allowed";
+"diag.testDefaultName" = "Test destination";
+"diag.regionMismatch" = "Geofence count mismatch";
+"diag.regionFail.coord" = "Invalid coordinate or over system limit";
+"diag.regionFail.perm" = "Location auth is not Always; system won't register geofences";
+"diag.row.persistent" = "Persistent alert";
+"diag.persistent.on" = "Ringing: %@";
+"diag.persistent.off" = "Idle";
+"diag.stopPersistent" = "Stop persistent alert";
+"settings.vibrationDesc" = "Keeps vibrating after arrival until you tap Got it";
+"settings.soundAssistDesc" = "Loops an alert tone after arrival until you tap Got it. Plays even when the ringer switch is off.";
+"diag.persistent.stopped" = "Persistent alert stopped manually";
+"diag.row.sound" = "Arrival sound";
+"diag.row.vibration" = "Vibration level";
+"diag.sound.on" = "On";
+"diag.sound.off" = "Off (vibration only on arrival)";
+"diag.vibration.level" = "%d%%";
+"live.sub.riding" = "Hachi keeps you company all the way";
+"live.sub.approaching" = "Hachi is up, almost there";
+"live.sub.arrived" = "Safely arrived, Hachi relaxes";
+"live.sub.remaining" = "%@ km to go, together";
+"diag.previewCard" = "Preview lock screen card";
+"diag.previewTitle" = "Lock screen card preview";
+"common.done" = "Done";
+
+"add.fallback.needWindow" = "Turn on the time window first (fallback fires based on the window end time)";
+
+/* Care mode (large card interface) */
+"care.title" = "Care Mode";
+"care.status" = "Current status";
+"care.step" = "Step %d of %d";
+"care.next" = "Next";
+"care.back" = "Back";
+"care.step.location" = "Pick location";
+"care.step.name" = "Name it";
+"care.step.distance" = "Alert distance";
+"care.step.window" = "Time window";
+"care.window.hint" = "Turn this on to get reminders only during the hours you set. Leave it off to get reminders all day.";
+"care.quick.home" = "Home";
+"care.quick.work" = "Work";
+"care.quick.school" = "School";
+"care.pickDistance" = "How far away should we alert you?";
+"care.allDay" = "All day";
+"care.onlyWindow" = "Only at set hours";
+"care.switch.on" = "ON";
+"care.switch.off" = "OFF";
+"care.switch.hint" = "Double tap to toggle";
+"care.window.effectOff" = "Now: all day";
+"care.window.effectOn" = "Now: %@ only";
+"care.repeatDays" = "Repeat";
+"care.enabled" = "On";
+"care.disabled" = "Off";
+"care.arrived" = "You have arrived";
+"care.ringSettings" = "Sound & vibration";
+"care.ring" = "Sound";
+"care.vibration" = "Vibration";
+"care.level.weak" = "Low";
+"care.level.mid" = "Medium";
+"care.level.strong" = "High";
+"care.gotIt" = "Got it";
+"care.later" = "Remind me in 5 min";
+"care.empty" = "No destinations yet";
+"care.emptyHint" = "Tap below to add your first destination";
+"care.edit" = "Edit destination";
+"common.delete" = "Delete";
+"common.cancel" = "Cancel";
+"dest.deleteConfirm" = "This destination will no longer trigger alerts. Delete it?";
+"dest.deleteButton" = "Delete this stop";

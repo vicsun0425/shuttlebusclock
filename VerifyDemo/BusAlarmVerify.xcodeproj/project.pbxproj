@@ -1,0 +1,603 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2A01810FAF97D6D3FCFFAA4D /* DistanceActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = AACF293F21F5B9407518A536 /* DistanceActivityAttributes.swift */; };
+		2BFD5C77FCD4420FE202F052 /* mascot_sleeping.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F8EF164259C05E77ABCF5051 /* mascot_sleeping.jpg */; };
+		48E46E3AE229BD6F2C842729 /* BusAlarmVerifyWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 02CE55738A45BFB48A0F1E82 /* BusAlarmVerifyWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		4C639A81E5360A729F5233CA /* mascot_alert.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 89131B9659CB16E00C311530 /* mascot_alert.jpg */; };
+		4CA4F672A9285349714E85F7 /* WatchSender.swift in Sources */ = {isa = PBXBuildFile; fileRef = 471627582F4B1568B9FF9ECE /* WatchSender.swift */; };
+		4E896A3C9D48717DBE7B3FCA /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AD2E8594C3C322EF33E6D86 /* AppTheme.swift */; };
+		5082DFFCE3B34FDE9E62B09C /* VerifyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29F93093C4F106B4DFCE798E /* VerifyView.swift */; };
+		5CB752D8E028CAEDB085EE41 /* LiveActivityVerifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C1B12F42984FEC17A4AFA49 /* LiveActivityVerifier.swift */; };
+		5D92D8D2D7EAE1E03BF16246 /* BusAlarmVerifyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C926A0F6A9F40B4C9E47990 /* BusAlarmVerifyApp.swift */; };
+		665902218ECB7B1FEEA31B9C /* MascotView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1626967F83BB3D24151941F3 /* MascotView.swift */; };
+		68AB2255FE43DEAE0D70F366 /* DistanceLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6FB5EFD7C60D47B87143D32 /* DistanceLiveActivity.swift */; };
+		6CA753BF3334A623E8514DD5 /* JourneyCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7F7DD113DBA89434869EC1D /* JourneyCard.swift */; };
+		7550A7962E632A1AD8768280 /* mascot_sleeping.jpg in Resources */ = {isa = PBXBuildFile; fileRef = D2720A79F509025A7F5F4545 /* mascot_sleeping.jpg */; };
+		77E12E33A221C73E3D374BCF /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C072C6D221E817CBDB4F2AB6 /* SettingsView.swift */; };
+		89843298F4603999058968E1 /* BusAlarmVerifyWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D42234B9BF4B890325F1B82 /* BusAlarmVerifyWatchApp.swift */; };
+		92C4B6A2FBDFE4E637592B2F /* AddDestinationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC4827B1361F05904BC3D503 /* AddDestinationView.swift */; };
+		934D4D8D1144281F628FB92C /* DestinationStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C56D5696B63B23A92C1EF6D5 /* DestinationStore.swift */; };
+		93B6410D8FB04CFD4644F890 /* mascot_alert.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8A237E3A1F1482B2229DBFA3 /* mascot_alert.jpg */; };
+		98B1AB599EBA34D095576C71 /* WatchVerifyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B32829D25C6BA17F7086B210 /* WatchVerifyView.swift */; };
+		A8BF7031659DDBCB6368D968 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F5706CACDC8CAE3ED080E8D /* ContentView.swift */; };
+		CD6ADF59ED6C0EB838625C13 /* FallbackScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 722F3941A16C54F2682DDC8F /* FallbackScheduler.swift */; };
+		D1ADFD17A542ACCD68C79A1F /* MascotImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB77DB93CCE010CD08E835E3 /* MascotImageView.swift */; };
+		E1D3311A2B6BF4415C86C29D /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C8B140EF5269D27B009E8C4 /* HomeView.swift */; };
+		E632951EA6BB308B63568EB1 /* AlarmScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42855615304D8F94C649398C /* AlarmScreenView.swift */; };
+		E868A4425FF8473076E85A40 /* DistanceActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = AACF293F21F5B9407518A536 /* DistanceActivityAttributes.swift */; };
+		E868C222342B6CD6BDDB572F /* LocationVerifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = F788CFF9EB7451773BFA73F6 /* LocationVerifier.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		BBDEAC3AE53E663C55F01398 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = ED3B816ED7017C93DBD7D3B6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D489B627B7C9C4221446C536;
+			remoteInfo = BusAlarmVerifyWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		1D8C223077ED01E294C00AEE /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				48E46E3AE229BD6F2C842729 /* BusAlarmVerifyWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		02CE55738A45BFB48A0F1E82 /* BusAlarmVerifyWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = BusAlarmVerifyWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		0D42234B9BF4B890325F1B82 /* BusAlarmVerifyWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BusAlarmVerifyWatchApp.swift; sourceTree = "<group>"; };
+		14896E20C326E7CAF792D778 /* BusAlarmVerifyWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BusAlarmVerifyWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1626967F83BB3D24151941F3 /* MascotView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MascotView.swift; sourceTree = "<group>"; };
+		29F93093C4F106B4DFCE798E /* VerifyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerifyView.swift; sourceTree = "<group>"; };
+		2AD2E8594C3C322EF33E6D86 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		42855615304D8F94C649398C /* AlarmScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmScreenView.swift; sourceTree = "<group>"; };
+		471627582F4B1568B9FF9ECE /* WatchSender.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSender.swift; sourceTree = "<group>"; };
+		4C926A0F6A9F40B4C9E47990 /* BusAlarmVerifyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BusAlarmVerifyApp.swift; sourceTree = "<group>"; };
+		5C1B12F42984FEC17A4AFA49 /* LiveActivityVerifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityVerifier.swift; sourceTree = "<group>"; };
+		5C8B140EF5269D27B009E8C4 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		69DA23E87A1341E18A92E9C0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		6F5706CACDC8CAE3ED080E8D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		722F3941A16C54F2682DDC8F /* FallbackScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FallbackScheduler.swift; sourceTree = "<group>"; };
+		89131B9659CB16E00C311530 /* mascot_alert.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = mascot_alert.jpg; sourceTree = "<group>"; };
+		897B19A409E7E9811D406435 /* BusAlarmVerify.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BusAlarmVerify.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8A237E3A1F1482B2229DBFA3 /* mascot_alert.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = mascot_alert.jpg; sourceTree = "<group>"; };
+		96544B9527DE06B6E3695C0E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A7F7DD113DBA89434869EC1D /* JourneyCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JourneyCard.swift; sourceTree = "<group>"; };
+		AACF293F21F5B9407518A536 /* DistanceActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DistanceActivityAttributes.swift; sourceTree = "<group>"; };
+		B32829D25C6BA17F7086B210 /* WatchVerifyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchVerifyView.swift; sourceTree = "<group>"; };
+		B6FB5EFD7C60D47B87143D32 /* DistanceLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DistanceLiveActivity.swift; sourceTree = "<group>"; };
+		BB77DB93CCE010CD08E835E3 /* MascotImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MascotImageView.swift; sourceTree = "<group>"; };
+		BC4827B1361F05904BC3D503 /* AddDestinationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddDestinationView.swift; sourceTree = "<group>"; };
+		C072C6D221E817CBDB4F2AB6 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		C56D5696B63B23A92C1EF6D5 /* DestinationStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DestinationStore.swift; sourceTree = "<group>"; };
+		D2720A79F509025A7F5F4545 /* mascot_sleeping.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = mascot_sleeping.jpg; sourceTree = "<group>"; };
+		DFCD85BB343F8868E9FBDB00 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F788CFF9EB7451773BFA73F6 /* LocationVerifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationVerifier.swift; sourceTree = "<group>"; };
+		F8EF164259C05E77ABCF5051 /* mascot_sleeping.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = mascot_sleeping.jpg; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0E435D18E2935F5C88AE3D95 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				89131B9659CB16E00C311530 /* mascot_alert.jpg */,
+				D2720A79F509025A7F5F4545 /* mascot_sleeping.jpg */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		2E855CEA23E7490055ECCD68 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				897B19A409E7E9811D406435 /* BusAlarmVerify.app */,
+				14896E20C326E7CAF792D778 /* BusAlarmVerifyWatch.app */,
+				02CE55738A45BFB48A0F1E82 /* BusAlarmVerifyWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		501D16ADA8403C3BD1CC4ABE /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				AACF293F21F5B9407518A536 /* DistanceActivityAttributes.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		54B6774D29D018F536B27E89 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				BC4827B1361F05904BC3D503 /* AddDestinationView.swift */,
+				42855615304D8F94C649398C /* AlarmScreenView.swift */,
+				2AD2E8594C3C322EF33E6D86 /* AppTheme.swift */,
+				4C926A0F6A9F40B4C9E47990 /* BusAlarmVerifyApp.swift */,
+				6F5706CACDC8CAE3ED080E8D /* ContentView.swift */,
+				C56D5696B63B23A92C1EF6D5 /* DestinationStore.swift */,
+				722F3941A16C54F2682DDC8F /* FallbackScheduler.swift */,
+				5C8B140EF5269D27B009E8C4 /* HomeView.swift */,
+				96544B9527DE06B6E3695C0E /* Info.plist */,
+				A7F7DD113DBA89434869EC1D /* JourneyCard.swift */,
+				5C1B12F42984FEC17A4AFA49 /* LiveActivityVerifier.swift */,
+				F788CFF9EB7451773BFA73F6 /* LocationVerifier.swift */,
+				BB77DB93CCE010CD08E835E3 /* MascotImageView.swift */,
+				1626967F83BB3D24151941F3 /* MascotView.swift */,
+				C072C6D221E817CBDB4F2AB6 /* SettingsView.swift */,
+				29F93093C4F106B4DFCE798E /* VerifyView.swift */,
+				471627582F4B1568B9FF9ECE /* WatchSender.swift */,
+				0E435D18E2935F5C88AE3D95 /* Resources */,
+			);
+			path = iOS;
+			sourceTree = "<group>";
+		};
+		728DE0975CF4440403B5AB78 /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+				B6FB5EFD7C60D47B87143D32 /* DistanceLiveActivity.swift */,
+				69DA23E87A1341E18A92E9C0 /* Info.plist */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
+		D7CDC92F4EDF02B77119A67C = {
+			isa = PBXGroup;
+			children = (
+				54B6774D29D018F536B27E89 /* iOS */,
+				501D16ADA8403C3BD1CC4ABE /* Shared */,
+				DF76F36D4087CDCF623DD042 /* Watch */,
+				728DE0975CF4440403B5AB78 /* Widget */,
+				2E855CEA23E7490055ECCD68 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DF76F36D4087CDCF623DD042 /* Watch */ = {
+			isa = PBXGroup;
+			children = (
+				0D42234B9BF4B890325F1B82 /* BusAlarmVerifyWatchApp.swift */,
+				DFCD85BB343F8868E9FBDB00 /* Info.plist */,
+				8A237E3A1F1482B2229DBFA3 /* mascot_alert.jpg */,
+				F8EF164259C05E77ABCF5051 /* mascot_sleeping.jpg */,
+				B32829D25C6BA17F7086B210 /* WatchVerifyView.swift */,
+			);
+			path = Watch;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		432544C8E3E3445A6A14A240 /* BusAlarmVerifyWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 65B9ED1B9DFB4ED0AADFF5DF /* Build configuration list for PBXNativeTarget "BusAlarmVerifyWatch" */;
+			buildPhases = (
+				914777D8A9A5F04B4745AAF9 /* Sources */,
+				71858FD65E5299D65C2EA1AC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BusAlarmVerifyWatch;
+			packageProductDependencies = (
+			);
+			productName = BusAlarmVerifyWatch;
+			productReference = 14896E20C326E7CAF792D778 /* BusAlarmVerifyWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A30F7A43032108B923555AF3 /* BusAlarmVerify */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA22046B39985B4F172E2A1F /* Build configuration list for PBXNativeTarget "BusAlarmVerify" */;
+			buildPhases = (
+				0D9C3E70766C84B331A4B2F3 /* Sources */,
+				DB2FFA6E2DF21CBEDC4DA7F0 /* Resources */,
+				1D8C223077ED01E294C00AEE /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CD1E3490A25F867EFD5C172D /* PBXTargetDependency */,
+			);
+			name = BusAlarmVerify;
+			packageProductDependencies = (
+			);
+			productName = BusAlarmVerify;
+			productReference = 897B19A409E7E9811D406435 /* BusAlarmVerify.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D489B627B7C9C4221446C536 /* BusAlarmVerifyWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 650B498E4EDAE37373A9468B /* Build configuration list for PBXNativeTarget "BusAlarmVerifyWidget" */;
+			buildPhases = (
+				89C2DF77AE0BD619DC6A192F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BusAlarmVerifyWidget;
+			packageProductDependencies = (
+			);
+			productName = BusAlarmVerifyWidget;
+			productReference = 02CE55738A45BFB48A0F1E82 /* BusAlarmVerifyWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		ED3B816ED7017C93DBD7D3B6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					432544C8E3E3445A6A14A240 = {
+						ProvisioningStyle = Automatic;
+					};
+					A30F7A43032108B923555AF3 = {
+						ProvisioningStyle = Automatic;
+					};
+					D489B627B7C9C4221446C536 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 500A1BEE7AE605A4BA2673FB /* Build configuration list for PBXProject "BusAlarmVerify" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = D7CDC92F4EDF02B77119A67C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2E855CEA23E7490055ECCD68 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A30F7A43032108B923555AF3 /* BusAlarmVerify */,
+				D489B627B7C9C4221446C536 /* BusAlarmVerifyWidget */,
+				432544C8E3E3445A6A14A240 /* BusAlarmVerifyWatch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		71858FD65E5299D65C2EA1AC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				93B6410D8FB04CFD4644F890 /* mascot_alert.jpg in Resources */,
+				2BFD5C77FCD4420FE202F052 /* mascot_sleeping.jpg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB2FFA6E2DF21CBEDC4DA7F0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C639A81E5360A729F5233CA /* mascot_alert.jpg in Resources */,
+				7550A7962E632A1AD8768280 /* mascot_sleeping.jpg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0D9C3E70766C84B331A4B2F3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				92C4B6A2FBDFE4E637592B2F /* AddDestinationView.swift in Sources */,
+				E632951EA6BB308B63568EB1 /* AlarmScreenView.swift in Sources */,
+				4E896A3C9D48717DBE7B3FCA /* AppTheme.swift in Sources */,
+				5D92D8D2D7EAE1E03BF16246 /* BusAlarmVerifyApp.swift in Sources */,
+				A8BF7031659DDBCB6368D968 /* ContentView.swift in Sources */,
+				934D4D8D1144281F628FB92C /* DestinationStore.swift in Sources */,
+				2A01810FAF97D6D3FCFFAA4D /* DistanceActivityAttributes.swift in Sources */,
+				CD6ADF59ED6C0EB838625C13 /* FallbackScheduler.swift in Sources */,
+				E1D3311A2B6BF4415C86C29D /* HomeView.swift in Sources */,
+				6CA753BF3334A623E8514DD5 /* JourneyCard.swift in Sources */,
+				5CB752D8E028CAEDB085EE41 /* LiveActivityVerifier.swift in Sources */,
+				E868C222342B6CD6BDDB572F /* LocationVerifier.swift in Sources */,
+				D1ADFD17A542ACCD68C79A1F /* MascotImageView.swift in Sources */,
+				665902218ECB7B1FEEA31B9C /* MascotView.swift in Sources */,
+				77E12E33A221C73E3D374BCF /* SettingsView.swift in Sources */,
+				5082DFFCE3B34FDE9E62B09C /* VerifyView.swift in Sources */,
+				4CA4F672A9285349714E85F7 /* WatchSender.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		89C2DF77AE0BD619DC6A192F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E868A4425FF8473076E85A40 /* DistanceActivityAttributes.swift in Sources */,
+				68AB2255FE43DEAE0D70F366 /* DistanceLiveActivity.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		914777D8A9A5F04B4745AAF9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				89843298F4603999058968E1 /* BusAlarmVerifyWatchApp.swift in Sources */,
+				98B1AB599EBA34D095576C71 /* WatchVerifyView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CD1E3490A25F867EFD5C172D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D489B627B7C9C4221446C536 /* BusAlarmVerifyWidget */;
+			targetProxy = BBDEAC3AE53E663C55F01398 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0A7993E7BF82F3D04DF40743 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		35DC94A3CCAFF895769F1F61 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vic.busalarm.verify.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3B1D3790974DEA39ED5B23C1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = Watch/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vic.busalarm.verify.watch;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		4E5C5E1B85F7B40248372555 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				INFOPLIST_FILE = Watch/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vic.busalarm.verify.watch;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		8C04D461BF6685AD406A6312 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vic.busalarm.verify.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		98DB2398EB84AC23F0222275 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = iOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vic.busalarm.verify;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AED96B3587724DDE0849B824 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = iOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vic.busalarm.verify;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B6E9E7E82FC78572DE2C53FD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		500A1BEE7AE605A4BA2673FB /* Build configuration list for PBXProject "BusAlarmVerify" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0A7993E7BF82F3D04DF40743 /* Debug */,
+				B6E9E7E82FC78572DE2C53FD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		650B498E4EDAE37373A9468B /* Build configuration list for PBXNativeTarget "BusAlarmVerifyWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				35DC94A3CCAFF895769F1F61 /* Debug */,
+				8C04D461BF6685AD406A6312 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		65B9ED1B9DFB4ED0AADFF5DF /* Build configuration list for PBXNativeTarget "BusAlarmVerifyWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4E5C5E1B85F7B40248372555 /* Debug */,
+				3B1D3790974DEA39ED5B23C1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FA22046B39985B4F172E2A1F /* Build configuration list for PBXNativeTarget "BusAlarmVerify" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				98DB2398EB84AC23F0222275 /* Debug */,
+				AED96B3587724DDE0849B824 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = ED3B816ED7017C93DBD7D3B6 /* Project object */;
+}

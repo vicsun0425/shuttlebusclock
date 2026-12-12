@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-i18n="meta.title">Hachi Stop · Never miss your stop again</title>
+<meta name="description" data-i18n="meta.desc" content="Hachi Stop is an on-device stop reminder app. Set a destination and alert distance; your Shiba Inu nudges you when it's time to get off. No account, no ads, no data collection.">
+<meta name="theme-color" content="#0E1116" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<!-- 尽早根据浏览器语言设定，避免文案闪烁：en 兜底 -->
+<script>
+(function () {
+  try {
+    var saved = localStorage.getItem('hachi-lang');
+    var langs = navigator.languages || [navigator.language || ''];
+    function normalize(l) {
+      l = (l || '').toLowerCase().replace('_', '-');
+      if (l.indexOf('ja') === 0) return 'ja';
+      if (l.indexOf('ko') === 0) return 'ko';
+      if (l.indexOf('zh') === 0) return 'zh';
+      return 'en';
+    }
+    var detected = 'en';
+    for (var i = 0; i < langs.length; i++) {
+      var n = normalize(langs[i]);
+      if (n !== 'en') { detected = n; break; }   // 命中 ja/ko/zh 优先
+    }
+    var lang = (saved && /^(en|ja|ko|zh)$/.test(saved)) ? saved : detected;
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = ({ en: 'en', ja: 'ja', ko: 'ko', zh: 'zh-Hans' })[lang];
+  } catch (e) {
+    document.documentElement.setAttribute('data-lang', 'en');
+  }
+})();
+</script>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="/">
+      <img src="assets/icon.svg" alt="">
+      <span data-i18n="brand">Hachi Stop</span>
+    </a>
+    <div class="nav-links">
+      <a href="#features" data-i18n="nav.features">Features</a>
+      <a href="#care" data-i18n="nav.care">Care mode</a>
+      <a href="#privacy" data-i18n="nav.privacy">Privacy</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <div class="lang-menu" id="langMenu">
+        <button type="button" class="lang-trigger" id="langTrigger"
+                aria-haspopup="true" aria-expanded="false" aria-label="Language">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor"
+               stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/>
+          </svg>
+          <span id="langInd">EN</span>
+          <svg class="lang-caret" viewBox="0 0 12 12" width="10" height="10" fill="none"
+               stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M2 4l4 4 4-4"/>
+          </svg>
+        </button>
+        <div class="lang-pop" id="langPop" role="menu" aria-label="Language">
+          <button type="button" class="lang-opt" data-lang-btn="en" role="menuitem">
+            <span class="lang-opt-name">English</span><span class="lang-opt-code">EN</span>
+          </button>
+          <button type="button" class="lang-opt" data-lang-btn="ja" role="menuitem">
+            <span class="lang-opt-name">日本語</span><span class="lang-opt-code">JA</span>
+          </button>
+          <button type="button" class="lang-opt" data-lang-btn="ko" role="menuitem">
+            <span class="lang-opt-name">한국어</span><span class="lang-opt-code">KO</span>
+          </button>
+          <button type="button" class="lang-opt" data-lang-btn="zh" role="menuitem">
+            <span class="lang-opt-name">简体中文</span><span class="lang-opt-code">ZH</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ══════════ Hero ══════════ -->
+<header class="hero">
+  <div class="wrap">
+    <span class="hero-eyebrow" data-i18n="hero.eyebrow">On-device only · No account · No ads</span>
+    <h1 data-i18n-html="hero.title">Never miss your stop.<br>Let Hachi wake you up.</h1>
+    <p data-i18n="hero.p">Set your destination and alert distance. As you get close, your Shiba Inu nudges you with vibration and a gentle alert — made for bus, subway, train and daily commutes.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#features" data-i18n="hero.cta1">See how it works</a>
+      <a class="btn btn-secondary" href="/privacy-en" data-i18n="hero.cta2">Privacy policy</a>
+    </div>
+    <div class="hero-shot">
+      <img src="assets/screenshots/en/home-en.jpg" data-shot="home" alt="Hachi Stop home screen" loading="lazy">
+    </div>
+  </div>
+</header>
+
+<!-- ══════════ 功能 ══════════ -->
+<section id="features">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2 data-i18n="features.title">More than a reminder</h2>
+      <p data-i18n="features.sub">From the Lock Screen card to the buzz on your wrist, Hachi stays with you for the last mile.</p>
+    </div>
+
+    <div class="grid">
+      <div class="card reveal">
+        <div class="card-icon">📍</div>
+        <h3 data-i18n="f1.t">Multiple stops</h3>
+        <p data-i18n="f1.p">Home, office, school, gym — each stop has its own icon, alert distance and time window, so they never get in each other's way.</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">🔔</div>
+        <h3 data-i18n="f2.t">Geo-fence alerts</h3>
+        <p data-i18n="f2.p">A system geo-fence wakes the app as you approach — banners show even on the Lock Screen. Set the distance anywhere from 0.5 to 3 km.</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">📱</div>
+        <h3 data-i18n="f3.t">Live Activity on Lock Screen</h3>
+        <p data-i18n="f3.p">Remaining distance and stage shown live, with a Dynamic Island animation. One glance tells you how far — no unlocking needed.</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">⌚</div>
+        <h3 data-i18n="f4.t">Apple Watch companion</h3>
+        <p data-i18n="f4.p">Your wrist buzzes on its own when you arrive — no need to pull out your phone. Distance syncs to the watch while you're on the move.</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">🔊</div>
+        <h3 data-i18n="f5.t">Continuous vibration &amp; sound</h3>
+        <p data-i18n="f5.p">Once you arrive, vibration and a looping chime continue until you tap "Got it". Even the deepest sleeper won't miss the stop.</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">🕐</div>
+        <h3 data-i18n="f6.t">Time-based backup</h3>
+        <p data-i18n="f6.p">When location drops out (tunnels, underground parking), a time-based alert still fires. Two safeguards, never one single signal.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ 真实截图 ══════════ -->
+<section class="shots" id="shots">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2 data-i18n="shots.title">See the real app</h2>
+      <p data-i18n="shots.sub">Actual screens from iPhone and Apple Watch — not a mockup.</p>
+    </div>
+    <div class="shot-row">
+      <figure class="shot reveal">
+        <img src="assets/screenshots/en/home-en.jpg" data-shot="home" alt="Home screen" loading="lazy">
+        <figcaption data-i18n="shots.c1">Home · Hachi walks with you</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="assets/screenshots/en/arrival-en.jpg" data-shot="arrival" alt="Arrival alert" loading="lazy">
+        <figcaption data-i18n="shots.c2">Arrival · Full-screen alert</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="assets/screenshots/en/add-en.jpg" data-shot="add" alt="Add a stop" loading="lazy">
+        <figcaption data-i18n="shots.c3">Add a stop in a few taps</figcaption>
+      </figure>
+      <figure class="shot reveal shot-watch">
+        <img src="assets/screenshots/en/watch.jpg" data-shot="watch" alt="Apple Watch" loading="lazy">
+        <figcaption data-i18n="shots.c4">Apple Watch · Buzz on arrival</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ 关怀模式（多图并排）══════════ -->
+<section class="care" id="care">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2 data-i18n="care.title">Care mode, for the people who need it most</h2>
+      <p data-i18n="care.sub">Bigger text, clearer switches, no illustrations — a simpler setup built for anyone who finds small text hard to read.</p>
+    </div>
+
+    <div class="care-copy reveal">
+      <ul class="feature-list">
+        <li data-i18n="care.l1">Extra-large type and high-contrast cards</li>
+        <li data-i18n="care.l2">On / Off shown with a sliding track, a check mark and a status word — never colour alone</li>
+        <li data-i18n="care.l3">One-tap shortcuts for Home / Work / School when naming a stop</li>
+        <li data-i18n="care.l4">A readable time window: start, end and repeat days at a glance</li>
+      </ul>
+    </div>
+
+    <div class="care-row">
+      <figure class="shot reveal">
+        <img src="assets/screenshots/en/care-home.jpg" data-shot="care-home" alt="Care mode home" loading="lazy">
+        <figcaption data-i18n="care.c1">Simplified home</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="assets/screenshots/en/care-on-en.jpg" data-shot="care-on" alt="Time window on" loading="lazy">
+        <figcaption data-i18n="care.c2">One-tap name shortcuts</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="assets/screenshots/en/care-off-en.jpg" data-shot="care-off" alt="Time window off" loading="lazy">
+        <figcaption data-i18n="care.c3">Time window · On</figcaption>
+      </figure>
+      <figure class="shot reveal">
+        <img src="assets/screenshots/en/add-en.jpg" data-shot="add" alt="Add a stop" loading="lazy">
+        <figcaption data-i18n="care.c4">Time window · Off, alerts all day</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ 隐私 ══════════ -->
+<section id="privacy">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2 data-i18n="privacy.title">Your location stays yours</h2>
+      <p data-i18n="privacy.sub">The one thing we cared about most when building this app.</p>
+    </div>
+
+    <div class="grid grid-2">
+      <div class="card reveal">
+        <div class="card-icon">🔒</div>
+        <h3 data-i18n="p1.t">Everything on your device</h3>
+        <p data-i18n="p1.p">Stop coordinates, time windows and settings all live on your device. There is no server, and we can't read any of it.</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">🚫</div>
+        <h3 data-i18n="p2.t">No ads, no analytics SDK</h3>
+        <p data-i18n="p2.p">No third-party analytics, ad or tracking SDK. No pop-ups, no ad pushes, no hidden reporting.</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">🎯</div>
+        <h3 data-i18n="p3.t">No user profiling</h3>
+        <p data-i18n="p3.p">No account system, no device identifiers, no behaviour analysis. We don't even know you installed it.</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">🛡️</div>
+        <h3 data-i18n="p4.t">Delete any time</h3>
+        <p data-i18n="p4.p">Delete the app and all its data goes with it — because it was only ever on your device. No need to contact us.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ 隐私亮眼条 ══════════ -->
+<section class="privacy-band">
+  <div class="wrap">
+    <div class="grid">
+      <div class="privacy-item reveal"><div class="tick">✓</div><h4 data-i18n="b1.t">No account</h4><p data-i18n="b1.p">Use it right away</p></div>
+      <div class="privacy-item reveal"><div class="tick">✓</div><h4 data-i18n="b2.t">No ads</h4><p data-i18n="b2.p">Completely free</p></div>
+      <div class="privacy-item reveal"><div class="tick">✓</div><h4 data-i18n="b3.t">No data collection</h4><p data-i18n="b3.p">Zero uploads</p></div>
+      <div class="privacy-item reveal"><div class="tick">✓</div><h4 data-i18n="b4.t">One permission</h4><p data-i18n="b4.p">Location only</p></div>
+      <div class="privacy-item reveal"><div class="tick">✓</div><h4 data-i18n="b5.t">No in-app purchases</h4><p data-i18n="b5.p">Buy once, keep it</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FAQ ══════════ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2 data-i18n="faq.title">Common questions</h2>
+      <p><span data-i18n="faq.sub">Still curious?</span> <a href="/faq-en" data-i18n="faq.link">Read the full FAQ</a>.</p>
+    </div>
+
+    <div class="faq reveal">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" data-i18n="q1.t">Is it really free?</button>
+        <div class="faq-a"><div class="faq-a-inner" data-i18n-html="q1.a">Yes. The app is completely free — no subscription, no in-app purchases, no ads.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" data-i18n="q2.t">Does the app use the internet?</button>
+        <div class="faq-a"><div class="faq-a-inner" data-i18n-html="q2.a">Apart from the <strong>Check Update</strong> button querying Apple for the latest version, the app <strong>makes no network requests</strong> and never uploads your location, stops or device identifiers.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" data-i18n="q3.t">Why does it need "Always" location access?</button>
+        <div class="faq-a"><div class="faq-a-inner" data-i18n-html="q3.a">Arrival alerts rely on geo-fences that must fire while your screen is off or the app is in the background, so "Always" is required. It's the core of the app — turn it off any time in iOS Settings → Privacy → Location Services → Hachi Stop.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" data-i18n="q4.t">Will it alert me inside a subway tunnel?</button>
+        <div class="faq-a"><div class="faq-a-inner" data-i18n-html="q4.a">GPS drops out in tunnels, so the app adds a <strong>time-based backup</strong>: your alert still fires at the time you set. Use station announcements and the app together for the best result.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CTA ══════════ -->
+<section style="padding-top:20px;">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2 data-i18n="cta.title">Ready to stop oversleeping your stop?</h2>
+      <p style="margin-bottom:26px;" data-i18n="cta.p">Search for "Hachi Stop" on the App Store to download.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="mailto:vic.sun@outlook.com?subject=Hachi%20Stop%20feedback" data-i18n="cta.c1">Send us feedback</a>
+        <a class="btn btn-secondary" href="#faq" data-i18n="cta.c2">Common questions</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-copy">
+      © 2026 Hachi Stop<br>
+      <a href="mailto:vic.sun@outlook.com">vic.sun@outlook.com</a>
+    </div>
+    <div class="footer-links">
+      <a href="/privacy-en" data-i18n="foot.privacy">Privacy policy</a>
+      <a href="/terms" data-i18n="foot.terms">Terms</a>
+      <a href="/thirdparty" data-i18n="foot.third">Third-party info</a>
+      <a href="/faq-en" data-i18n="foot.faq">FAQ</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ══════════ 四语文案 ══════════ */
+var I18N = {
+  en: {
+    'meta.title': 'Hachi Stop · Never miss your stop again',
+    'meta.desc': 'Hachi Stop is an on-device stop reminder app. Set a destination and alert distance; your Shiba Inu nudges you when it is time to get off. No account, no ads, no data collection.',
+    'brand': 'Hachi Stop',
+    'lang.hint': 'Language',
+    'nav.features': 'Features', 'nav.care': 'Care mode', 'nav.privacy': 'Privacy', 'nav.faq': 'FAQ',
+    'hero.eyebrow': 'On-device only · No account · No ads',
+    'hero.title': 'Never miss your stop.<br>Let Hachi wake you up.',
+    'hero.p': 'Set your destination and alert distance. As you get close, your Shiba Inu nudges you with vibration and a gentle alert — made for bus, subway, train and daily commutes.',
+    'hero.cta1': 'See how it works', 'hero.cta2': 'Privacy policy',
+    'features.title': 'More than a reminder',
+    'features.sub': 'From the Lock Screen card to the buzz on your wrist, Hachi stays with you for the last mile.',
+    'f1.t': 'Multiple stops', 'f1.p': 'Home, office, school, gym — each stop has its own icon, alert distance and time window, so they never get in each other\'s way.',
+    'f2.t': 'Geo-fence alerts', 'f2.p': 'A system geo-fence wakes the app as you approach — banners show even on the Lock Screen. Set the distance anywhere from 0.5 to 3 km.',
+    'f3.t': 'Live Activity on Lock Screen', 'f3.p': 'Remaining distance and stage shown live, with a Dynamic Island animation. One glance tells you how far — no unlocking needed.',
+    'f4.t': 'Apple Watch companion', 'f4.p': 'Your wrist buzzes on its own when you arrive — no need to pull out your phone. Distance syncs to the watch while you are on the move.',
+    'f5.t': 'Continuous vibration & sound', 'f5.p': 'Once you arrive, vibration and a looping chime continue until you tap "Got it". Even the deepest sleeper won\'t miss the stop.',
+    'f6.t': 'Time-based backup', 'f6.p': 'When location drops out (tunnels, underground parking), a time-based alert still fires. Two safeguards, never one single signal.',
+    'shots.title': 'See the real app', 'shots.sub': 'Actual screens from iPhone and Apple Watch — not a mockup.',
+    'shots.c1': 'Home · Hachi walks with you', 'shots.c2': 'Arrival · Full-screen alert', 'shots.c3': 'Add a stop in a few taps', 'shots.c4': 'Apple Watch · Buzz on arrival',
+    'care.title': 'Care mode, for the people who need it most',
+    'care.sub': 'Bigger text, clearer switches, no illustrations — a simpler setup built for anyone who finds small text hard to read.',
+    'care.l1': 'Extra-large type and high-contrast cards',
+    'care.l2': 'On / Off shown with a sliding track, a check mark and a status word — never colour alone',
+    'care.l3': 'One-tap shortcuts for Home / Work / School when naming a stop',
+    'care.l4': 'A readable time window: start, end and repeat days at a glance',
+    'care.c1': 'Simplified home', 'care.c2': 'One-tap name shortcuts', 'care.c3': 'Time window · On', 'care.c4': 'Time window · Off, alerts all day',
+    'privacy.title': 'Your location stays yours', 'privacy.sub': 'The one thing we cared about most when building this app.',
+    'p1.t': 'Everything on your device', 'p1.p': 'Stop coordinates, time windows and settings all live on your device. There is no server, and we can\'t read any of it.',
+    'p2.t': 'No ads, no analytics SDK', 'p2.p': 'No third-party analytics, ad or tracking SDK. No pop-ups, no ad pushes, no hidden reporting.',
+    'p3.t': 'No user profiling', 'p3.p': 'No account system, no device identifiers, no behaviour analysis. We don\'t even know you installed it.',
+    'p4.t': 'Delete any time', 'p4.p': 'Delete the app and all its data goes with it — because it was only ever on your device. No need to contact us.',
+    'b1.t': 'No account', 'b1.p': 'Use it right away', 'b2.t': 'No ads', 'b2.p': 'Completely free',
+    'b3.t': 'No data collection', 'b3.p': 'Zero uploads', 'b4.t': 'One permission', 'b4.p': 'Location only',
+    'b5.t': 'No in-app purchases', 'b5.p': 'Buy once, keep it',
+    'faq.title': 'Common questions', 'faq.sub': 'Still curious?', 'faq.link': 'Read the full FAQ',
+    'q1.t': 'Is it really free?', 'q1.a': 'Yes. The app is completely free — no subscription, no in-app purchases, no ads.',
+    'q2.t': 'Does the app use the internet?', 'q2.a': 'Apart from the <strong>Check Update</strong> button querying Apple for the latest version, the app <strong>makes no network requests</strong> and never uploads your location, stops or device identifiers.',
+    'q3.t': 'Why does it need "Always" location access?', 'q3.a': 'Arrival alerts rely on geo-fences that must fire while your screen is off or the app is in the background, so "Always" is required. It\'s the core of the app — turn it off any time in iOS Settings → Privacy → Location Services → Hachi Stop.',
+    'q4.t': 'Will it alert me inside a subway tunnel?', 'q4.a': 'GPS drops out in tunnels, so the app adds a <strong>time-based backup</strong>: your alert still fires at the time you set. Use station announcements and the app together for the best result.',
+    'cta.title': 'Ready to stop oversleeping your stop?', 'cta.p': 'Search for "Hachi Stop" on the App Store to download.',
+    'cta.c1': 'Send us feedback', 'cta.c2': 'Common questions',
+    'foot.privacy': 'Privacy policy', 'foot.terms': 'Terms', 'foot.third': 'Third-party info', 'foot.faq': 'FAQ'
+  },
+
+  ja: {
+    'meta.title': 'Hachi Stop · 乗り過ごしを防ぐ到着アラート',
+    'meta.desc': 'Hachi Stop は端末内だけで動作する到着アラートアプリです。目的地と通知距離を設定すると、柴犬が降りる頃を知らせます。アカウント不要・広告なし・データ収集なし。',
+    'brand': 'Hachi Stop',
+    'lang.hint': '言語',
+    'nav.features': '機能', 'nav.care': 'ケアモード', 'nav.privacy': 'プライバシー', 'nav.faq': 'よくある質問',
+    'hero.eyebrow': '端末内だけで動作 · アカウント不要 · 広告なし',
+    'hero.title': '乗り過ごさない。<br>柴犬が起こしてくれる。',
+    'hero.p': '目的地と通知距離を設定するだけ。近づくと柴犬が振動とやさしいアラートで知らせます。バス・地下鉄・電車・通勤通学のために。',
+    'hero.cta1': '使い方を見る', 'hero.cta2': 'プライバシーポリシー',
+    'features.title': 'ただのアラートじゃない',
+    'features.sub': 'ロック画面のカードから手首の振動まで、Hachi が最後の一駅まで寄り添います。',
+    'f1.t': '複数目的地', 'f1.p': '家・会社・学校・ジム。それぞれにアイコン、通知距離、時間帯を個別設定でき、互いに干渉しません。',
+    'f2.t': 'ジオフェンス通知', 'f2.p': '近づくとシステムのジオフェンスがアプリを起こし、ロック画面にもバナーを表示。距離は 0.5〜3 km から選べます。',
+    'f3.t': 'ロック画面のライブアクティビティ', 'f3.p': '残り距離と段階をリアルタイム表示。ダイナミックアイランドのアニメーションも。ロック解除せずひと目でわかります。',
+    'f4.t': 'Apple Watch 連携', 'f4.p': '到着時は手首が単独で振動し、スマホを取り出す必要なし。移動中も距離が手表に同期します。',
+    'f5.t': '振動とサウンドが続く', 'f5.p': '到着後は「わかった」を押すまで振動とアラート音が繰り返し鳴ります。寝ていても乗り過ごしません。',
+    'f6.t': '時間でのバックアップ', 'f6.p': 'トンネルや地下駐車場で位置情報が途切れても、設定した時刻にアラートが鳴ります。二重の保険。',
+    'shots.title': '実際の画面を見る', 'shots.sub': 'iPhone と Apple Watch の実際の画面です。モックアップではありません。',
+    'shots.c1': 'ホーム · Hachi が一緒に歩く', 'shots.c2': '到着 · 全画面アラート', 'shots.c3': '目的地を数タップで追加', 'shots.c4': 'Apple Watch · 到着で振動',
+    'care.title': 'ケアモード · もっと見やすく',
+    'care.sub': '大きな文字、わかりやすいスイッチ、イラストなし。小さな文字が読みづらい方のためのシンプルな設定です。',
+    'care.l1': '特大文字と高コントラストのカード',
+    'care.l2': 'オン/オフをスライド・チェック・状態語で表示。色だけに頼りません',
+    'care.l3': '目的地の名前を「家 / 会社 / 学校」からワンタップ入力',
+    'care.l4': '時間帯をひと目で：開始・終了・繰り返し曜日',
+    'care.c1': 'シンプルなホーム', 'care.c2': 'ワンタップ名前入力', 'care.c3': '時間帯 · オン', 'care.c4': '時間帯 · オフ（終日通知）',
+    'privacy.title': '位置情報はあなたのもの', 'privacy.sub': 'このアプリを作るとき、いちばん大切にしたことです。',
+    'p1.t': 'すべて端末内に', 'p1.p': '目的地の座標、時間帯、設定はすべてあなたの端末内。サーバーはなく、私たちも読み取れません。',
+    'p2.t': '広告なし・解析 SDK なし', 'p2.p': '第三者解析・広告・トラッキング SDK は一切なし。ポップアップも広告プッシュも隠れた送信もありません。',
+    'p3.t': 'ユーザー分析なし', 'p3.p': 'アカウント制度も端末識別子も行動分析もありません。インストールされたことすら知りません。',
+    'p4.t': 'いつでも削除', 'p4.p': 'アプリを消せばデータも消えます。最初から端末内にしかないからです。連絡は不要です。',
+    'b1.t': 'アカウントなし', 'b1.p': 'すぐ使える', 'b2.t': '広告なし', 'b2.p': '完全無料',
+    'b3.t': 'データ収集なし', 'b3.p': 'アップロードゼロ', 'b4.t': '権限は一つ', 'b4.p': '位置情報のみ',
+    'b5.t': 'アプリ内課金なし', 'b5.p': '一度きり',
+    'faq.title': 'よくある質問', 'faq.sub': 'まだ疑問がありますか？', 'faq.link': 'すべての質問を見る',
+    'q1.t': '本当に無料ですか？', 'q1.a': 'はい。完全無料で、サブスクもアプリ内課金も広告もありません。',
+    'q2.t': 'アプリは通信しますか？', 'q2.a': '<strong>アップデート確認</strong>ボタンで Apple に最新バージョンを問い合わせるほかは、<strong>一切通信しません</strong>。位置情報・目的地・端末識別子をアップロードすることはありません。',
+    'q3.t': 'なぜ「常に」位置情報が必要？', 'q3.a': '到着通知は画面オフやバックグラウンドでも動くジオフェンスに依存するため、「常に」が必要です。アプリの核となる機能です。iOS 設定 → プライバシー → 位置情報サービス → Hachi Stop からいつでもオフにできます。',
+    'q4.t': '地下鉄のトンネルでも通知されますか？', 'q4.a': 'トンネルでは GPS が途切れますが、<strong>時刻でのバックアップ</strong>で設定時刻にアラートが鳴ります。車内アナウンスと併用してください。',
+    'cta.title': '乗り過ごしをやめませんか？', 'cta.p': 'App Store で「Hachi Stop」を検索してダウンロード。',
+    'cta.c1': 'ご意見を送る', 'cta.c2': 'よくある質問',
+    'foot.privacy': 'プライバシー', 'foot.terms': '利用規約', 'foot.third': '第三者情報', 'foot.faq': 'よくある質問'
+  },
+
+  ko: {
+    'meta.title': 'Hachi Stop · 정류장을 놓치지 마세요',
+    'meta.desc': 'Hachi Stop은 기기 안에서만 동작하는 도착 알림 앱입니다. 목적지와 알림 거리를 설정하면 시바견이 내릴 때를 알려줍니다. 계정 불필요, 광고 없음, 데이터 수집 없음.',
+    'brand': 'Hachi Stop',
+    'lang.hint': '언어',
+    'nav.features': '기능', 'nav.care': ' 케어 모드', 'nav.privacy': '개인정보', 'nav.faq': '자주 묻는 질문',
+    'hero.eyebrow': '기기 안에서만 동작 · 계정 불필요 · 광고 없음',
+    'hero.title': '정류장을 놓치지 마세요.<br>하치가 깨워드립니다.',
+    'hero.p': '목적지와 알림 거리를 설정하세요. 가까워지면 시바견이 진동과 부드러운 알림으로 알려줍니다. 버스, 지하철, 기차, 출퇴근을 위해 만들었습니다.',
+    'hero.cta1': '기능 살펴보기', 'hero.cta2': '개인정보 처리방침',
+    'features.title': '단순한 알림 그 이상',
+    'features.sub': '잠금 화면 카드부터 손목의 진동까지, 하치가 마지막 한 정거장까지 함께합니다.',
+    'f1.t': '여러 목적지', 'f1.p': '집, 회사, 학교, 체육관 — 각 목적지마다 아이콘, 알림 거리, 시간대를 따로 설정해 서로 간섭하지 않습니다.',
+    'f2.t': '지오펜스 알림', 'f2.p': '가까워지면 시스템 지오펜스가 앱을 깨우고 잠금 화면에도 배너가 표시됩니다. 거리는 0.5~3km로 설정 가능합니다.',
+    'f3.t': '잠금 화면 라이브 액티비티', 'f3.p': '남은 거리와 단계를 실시간으로 보여주며 다이내믹 아일랜드 애니메이션도 지원합니다. 잠금 해제 없이 한눈에 확인하세요.',
+    'f4.t': 'Apple Watch 연동', 'f4.p': '도착하면 손목이 따로 진동해 휴대폰을 꺼낼 필요가 없습니다. 이동 중에도 거리가 워치에 동기화됩니다.',
+    'f5.t': '지속되는 진동과 소리', 'f5.p': '도착 후 "확인"을 누를 때까지 진동과 알림음이 반복됩니다. 깊이 잠들어도 정류장을 놓치지 않습니다.',
+    'f6.t': '시간 백업', 'f6.p': '터널이나 지하 주차장에서 위치 신호가 끊겨도 설정한 시간에 알림이 울립니다. 이중 안전장치입니다.',
+    'shots.title': '실제 앱 화면', 'shots.sub': 'iPhone과 Apple Watch의 실제 화면입니다. 목업이 아닙니다.',
+    'shots.c1': '홈 · 하치가 함께 걸어요', 'shots.c2': '도착 · 전체 화면 알림', 'shots.c3': '목적지 몇 번의 탭으로 추가', 'shots.c4': 'Apple Watch · 도착 시 진동',
+    'care.title': '케어 모드 · 더 보기 편하게',
+    'care.sub': '큰 글씨, 명확한 스위치, 일러스트 제거 — 작은 글씨가 읽기 어려운 분을 위한 단순한 설정입니다.',
+    'care.l1': '초대형 글씨와 고대비 카드',
+    'care.l2': 'ON/OFF를 슬라이더, 체크 표시, 상태 단어로 표시 — 색만으로 구분하지 않습니다',
+    'care.l3': '목적지 이름을 "집 / 회사 / 학교"로 한 번에 입력',
+    'care.l4': '시간대를 한눈에: 시작, 종료, 반복 요일',
+    'care.c1': '단순해진 홈', 'care.c2': '한 번에 이름 입력', 'care.c3': '시간대 · 켜짐', 'care.c4': '시간대 · 꺼짐 (종일 알림)',
+    'privacy.title': '위치 정보는 나만의 것',
+    'privacy.sub': '이 앱을 만들 때 가장 중요하게 생각한 부분입니다.',
+    'p1.t': '모두 기기 안에', 'p1.p': '목적지 좌표, 시간대, 설정은 모두 기기 안에 있습니다. 서버는 없고, 저희도 읽을 수 없습니다.',
+    'p2.t': '광고 없음, 분석 SDK 없음', 'p2.p': '제3자 분석, 광고, 추적 SDK가 전혀 없습니다. 팝업, 광고 푸시, 숨겨진 전송도 없습니다.',
+    'p3.t': '사용자 분석 없음', 'p3.p': '계정 체계도, 기기 식별자도, 행동 분석도 없습니다. 설치 사실조차 모릅니다.',
+    'p4.t': '언제든 삭제', 'p4.p': '앱을 지우면 모든 데이터도 사라집니다. 애초에 기기 안에만 있었기 때문입니다. 연락은 필요 없습니다.',
+    'b1.t': '계정 없음', 'b1.p': '바로 사용', 'b2.t': '광고 없음', 'b2.p': '완전 무료',
+    'b3.t': '데이터 수집 없음', 'b3.p': '업로드 없음', 'b4.t': '권한 하나', 'b4.p': '위치 정보만',
+    'b5.t': '인앱 결제 없음', 'b5.p': '한 번 구매',
+    'faq.title': '자주 묻는 질문', 'faq.sub': '궁금한 점이 더 있나요?', 'faq.link': '전체 FAQ 보기',
+    'q1.t': '정말 무료인가요?', 'q1.a': '네. 완전 무료이며 구독, 인앱 결제, 광고가 없습니다.',
+    'q2.t': '앱이 인터넷을 사용하나요?', 'q2.a': '<strong>업데이트 확인</strong> 버튼으로 Apple에 최신 버전을 문의하는 것 외에는 <strong>네트워크 요청을 전혀 하지 않으며</strong> 위치, 목적지, 기기 식별자를 업로드하지 않습니다.',
+    'q3.t': '왜 "항상" 위치 권한이 필요한가요?', 'q3.a': '도착 알림은 화면이 꺼져 있거나 백그라운드에서도 작동해야 하는 지오펜스를 사용하므로 "항상"이 필요합니다. 앱의 핵심 기능입니다. iOS 설정 → 개인정보 → 위치 서비스 → Hachi Stop에서 언제든 끌 수 있습니다.',
+    'q4.t': '지하철 터널에서도 알림이 오나요?', 'q4.a': '터널에서는 GPS가 끊기지만 <strong>시간 백업</strong>으로 설정한 시간에 알림이 울립니다. 역 안내 방송과 함께 사용하세요.',
+    'cta.title': '정류장 놓침을 그만두시겠어요?', 'cta.p': 'App Store에서 "Hachi Stop"을 검색해 다운로드하세요.',
+    'cta.c1': '의견 보내기', 'cta.c2': '자주 묻는 질문',
+    'foot.privacy': '개인정보 처리방침', 'foot.terms': '이용 약관', 'foot.third': '제3자 정보', 'foot.faq': 'FAQ'
+  },
+
+  zh: {
+    'meta.title': '小柴守站 · 睡过站？让 Hachi 叫醒你',
+    'meta.desc': '小柴守站是一款完全本地运行的到站提醒 App。设定目的地与提醒距离，接近时柴犬会用震动和提醒叫你准备下车。无账号、无广告、不收集数据。',
+    'brand': '小柴守站',
+    'lang.hint': '语言',
+    'nav.features': '功能', 'nav.care': '关怀模式', 'nav.privacy': '隐私', 'nav.faq': '常见问题',
+    'hero.eyebrow': '完全本地运行 · 无需账号 · 无广告',
+    'hero.title': '睡过站？<br>让 Hachi 叫醒你',
+    'hero.p': '设定目的地与提醒距离，接近时柴犬会用震动和提醒叫你准备下车。为公交、地铁、火车、班车通勤而生。',
+    'hero.cta1': '看看它能做什么', 'hero.cta2': '隐私政策',
+    'features.title': '不只是提醒',
+    'features.sub': '从锁屏卡片到手表震动，Hachi 陪你走完最后一公里。',
+    'f1.t': '多目的地管理', 'f1.p': '家、公司、学校、健身房……每个目的地独立设置图标、提醒距离与提醒时段，互不干扰。',
+    'f2.t': '地理围栏触发', 'f2.p': '靠近目的地时由系统地理围栏唤醒，锁屏也能弹横幅。距离可按你习惯设成 0.5 公里到 3 公里。',
+    'f3.t': '锁屏实时卡片', 'f3.p': '实时显示剩余距离与阶段状态，还带灵动岛动画。不用解锁 App，抬眼就知道还有多远。',
+    'f4.t': 'Apple Watch 联动', 'f4.p': '到站时手表独立震动提醒，手机不用掏出来。行程中手表也会同步显示距离。',
+    'f5.t': '持续震动响铃', 'f5.p': '到站后持续震动并循环播放提示音，直到你点「知道了」。车上睡得再沉也不会错过。',
+    'f6.t': '时间兜底', 'f6.p': '定位暂时失效时（隧道、地下车库），按设定的时间点仍会提醒你。双保险，不靠单一信号。',
+    'shots.title': '看看真实界面', 'shots.sub': '来自 iPhone 和 Apple Watch 的真实截图，不是示意图。',
+    'shots.c1': '首页 · Hachi 陪你走', 'shots.c2': '到站 · 全屏提醒', 'shots.c3': '几步添加目的地', 'shots.c4': 'Apple Watch · 到站震动',
+    'care.title': '关怀模式，给最需要的人',
+    'care.sub': '更大字号、更清楚的开关、去掉插画——为看不清小字的人设计的简化设置。',
+    'care.l1': '超大字号与高对比度卡片',
+    'care.l2': '开/关用滑块、对勾和状态词表示，不靠颜色单独传达',
+    'care.l3': '命名目的地时一键填入「家 / 公司 / 学校」',
+    'care.l4': '时段一目了然：开始、结束、重复星期',
+    'care.c1': '简化首页', 'care.c2': '一键填入名称', 'care.c3': '时段 · 已开', 'care.c4': '时段 · 已关（全天提醒）',
+    'privacy.title': '你的位置，只属于你', 'privacy.sub': '这是我们做这个 App 时最在意的一件事。',
+    'p1.t': '数据全在本地', 'p1.p': '你添加的目的地坐标、提醒时段、设置项，全部存在你自己的设备上。我们没有服务器，也读不到。',
+    'p2.t': '无广告、无统计 SDK', 'p2.p': '不含任何第三方分析、广告或追踪 SDK。没有弹窗、没有推送广告、没有隐藏上报。',
+    'p3.t': '不做用户画像', 'p3.p': '没有账号体系，不采集设备标识符，不做行为分析。我们甚至不知道你安装了这个 App。',
+    'p4.t': '可随时删除', 'p4.p': '删掉 App 就删掉全部数据——因为数据本来就只在你设备上。无需联系我们。',
+    'b1.t': '无账号', 'b1.p': '打开即用', 'b2.t': '无广告', 'b2.p': '完全免费',
+    'b3.t': '无数据收集', 'b3.p': '零上传', 'b4.t': '单一权限', 'b4.p': '仅定位',
+    'b5.t': '无内购', 'b5.p': '一次买断',
+    'faq.title': '常见问题', 'faq.sub': '还有疑问？', 'faq.link': '查看完整常见问题',
+    'q1.t': '真的完全免费吗？', 'q1.a': '是的。App 完全免费，没有订阅、没有内购、没有广告。',
+    'q2.t': 'App 会联网吗？', 'q2.a': '除了你手动点<strong>「检查更新」</strong>时向 Apple 查询一次最新版本号，App <strong>不会发起任何网络请求</strong>，也不会上传定位、目的地或任何设备标识符。',
+    'q3.t': '为什么需要「始终定位」权限？', 'q3.a': '到站提醒依赖地理围栏，在你锁屏或 App 在后台时也要能触发，所以需要「始终定位」。这是本 App 的核心功能，你可以在 iOS 设置 → 隐私 → 定位服务 → 小柴守站 中随时关闭。',
+    'q4.t': '地铁隧道里还能提醒吗？', 'q4.a': '隧道里 GPS 信号会丢失，所以 App 提供了<strong>时间兜底</strong>：按你设定的时段，到点仍会提醒你。请结合报站广播和 App 提示一起判断。',
+    'cta.title': '准备好不睡过站了吗？', 'cta.p': '在 App Store 搜索「小柴守站」即可下载。',
+    'cta.c1': '给我们反馈', 'cta.c2': '常见问题',
+    'foot.privacy': '隐私政策', 'foot.terms': '用户协议', 'foot.third': '第三方信息', 'foot.faq': '常见问题'
+  }
+};
+
+/* ══════════ 应用语言 ══════════ */
+function applyLang(lang) {
+  if (!I18N[lang]) lang = 'en';
+  var d = I18N[lang];
+  document.documentElement.setAttribute('data-lang', lang);
+  document.documentElement.lang = ({ en: 'en', ja: 'ja', ko: 'ko', zh: 'zh-Hans' })[lang];
+
+  document.querySelectorAll('[data-i18n]').forEach(function (el) {
+    var v = d[el.getAttribute('data-i18n')];
+    if (v !== undefined) {
+      el.textContent = v;
+      if (el.tagName === 'META') el.setAttribute('content', v);
+    }
+  });
+  document.querySelectorAll('[data-i18n-html]').forEach(function (el) {
+    var v = d[el.getAttribute('data-i18n-html')];
+    if (v !== undefined) el.innerHTML = v;
+  });
+
+  // 法律页链接：中文走中文版，其余走英文版
+  document.querySelectorAll('a[href="/privacy-en"]').forEach(function (a) {
+    a.href = (lang === 'zh') ? '/privacy' : '/privacy-en';
+  });
+  document.querySelectorAll('a[href="/faq-en"]').forEach(function (a) {
+    a.href = (lang === 'zh') ? '/faq' : '/faq-en';
+  });
+  // terms / thirdparty 目前只有中文版，非中文用户暂指向英文隐私页，避免出现 404
+  document.querySelectorAll('a[href="/terms"]').forEach(function (a) {
+    a.href = (lang === 'zh') ? '/terms' : '/privacy-en';
+  });
+  document.querySelectorAll('a[href="/thirdparty"]').forEach(function (a) {
+    a.href = (lang === 'zh') ? '/thirdparty' : '/privacy-en';
+  });
+
+  // 截图按语言切换：en/ja/ko/zh 四语各自指向本语言截图（28 张已全部齐备）。
+  // 下方 onerror 仅作极端情况下的安全网，正常不会触发。
+  var shotMap = {
+    ja: {
+      home:    'assets/screenshots/ja/home-ja.jpg',
+      arrival: 'assets/screenshots/ja/arrival-ja.jpg',
+      add:     'assets/screenshots/ja/add-ja.jpg',
+      watch:   'assets/screenshots/ja/watch-ja.jpg',
+      'care-home': 'assets/screenshots/ja/care-home-ja.jpg',
+      'care-on':   'assets/screenshots/ja/care-on-ja.jpg',
+      'care-off':  'assets/screenshots/ja/care-off-ja.jpg'
+    },
+    ko: {
+      home:    'assets/screenshots/ko/home-ko.jpg',
+      arrival: 'assets/screenshots/ko/arrival-ko.jpg',
+      add:     'assets/screenshots/ko/add-ko.jpg',
+      watch:   'assets/screenshots/ko/watch-ko.jpg',
+      'care-home': 'assets/screenshots/ko/care-home-ko.jpg',
+      'care-on':   'assets/screenshots/ko/care-on-ko.jpg',
+      'care-off':  'assets/screenshots/ko/care-off-ko.jpg'
+    },
+    zh: {
+      home:    'assets/screenshots/zh/home-zh.jpg',
+      watch:   'assets/screenshots/zh/watch-zh.jpg',
+      arrival: 'assets/screenshots/zh/arrival-zh.jpg',
+      add:     'assets/screenshots/zh/add-zh.jpg',
+      'care-home': 'assets/screenshots/zh/care-home-zh.jpg',
+      'care-on':   'assets/screenshots/zh/care-on-zh.jpg',
+      'care-off':  'assets/screenshots/zh/care-off-zh.jpg'
+    }
+  };
+  var shots = shotMap[lang] || {};
+  var fallback = {
+    home: 'home-en.jpg', arrival: 'arrival-en.jpg', add: 'add-en.jpg',
+    watch: 'watch.jpg', 'care-home': 'care-home-en.jpg',
+    'care-on': 'care-on-en.jpg', 'care-off': 'care-off-en.jpg'
+  };
+  document.querySelectorAll('[data-shot]').forEach(function (img) {
+    var key = img.getAttribute('data-shot');
+    var src = shots[key] || ('assets/screenshots/en/' + fallback[key]);
+    // 兜底：万一某张图加载失败，回退英文图，杜绝裂图。
+    img.onerror = function () {
+      var fb = 'assets/screenshots/en/' + fallback[key];
+      if (img.getAttribute('src') !== fb) img.setAttribute('src', fb);
+    };
+    if (src && img.getAttribute('src') !== src) img.setAttribute('src', src);
+  });
+
+  var ind = document.getElementById('langInd');
+  if (ind) ind.textContent = ({ en: 'EN', ja: 'JA', ko: 'KO', zh: 'ZH' })[lang]
+                             || lang.toUpperCase();
+  document.querySelectorAll('[data-lang-btn]').forEach(function (b) {
+    var on = b.getAttribute('data-lang-btn') === lang;
+    b.classList.toggle('active', on);
+    b.setAttribute('aria-checked', on ? 'true' : 'false');
+  });
+}
+
+var currentLang = document.documentElement.getAttribute('data-lang') || 'en';
+applyLang(currentLang);
+
+/* 语言菜单：展开 / 收起 / 点击外部关闭 */
+var langTrigger = document.getElementById('langTrigger');
+var langPop = document.getElementById('langPop');
+function setLangMenu(open) {
+  if (!langTrigger || !langPop) return;
+  langTrigger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  langPop.classList.toggle('open', open);
+}
+if (langTrigger) {
+  langTrigger.addEventListener('click', function (e) {
+    e.stopPropagation();
+    setLangMenu(langPop.classList.contains('open') ? false : true);
+  });
+}
+document.addEventListener('click', function (e) {
+  if (langPop && langPop.classList.contains('open') &&
+      !document.getElementById('langMenu').contains(e.target)) setLangMenu(false);
+});
+document.addEventListener('keydown', function (e) {
+  if (e.key === 'Escape') setLangMenu(false);
+});
+
+/* 语言选项：切换 + 记住 + 收起菜单 */
+document.querySelectorAll('[data-lang-btn]').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var lang = btn.getAttribute('data-lang-btn');
+    applyLang(lang);
+    try { localStorage.setItem('hachi-lang', lang); } catch (e) {}
+    setLangMenu(false);
+  });
+});
+
+/* FAQ 手风琴 —— 一次只展开一个 + aria 同步 */
+document.querySelectorAll('.faq-q').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var item = btn.parentElement;
+    var wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(function (o) {
+      o.classList.remove('open');
+      o.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+    });
+    if (!wasOpen) {
+      item.classList.add('open');
+      btn.setAttribute('aria-expanded', 'true');
+    }
+  });
+});
+
+/* 滚动入场动画 */
+var io = new IntersectionObserver(function (entries) {
+  entries.forEach(function (e) {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      io.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.reveal').forEach(function (el, i) {
+  el.style.transitionDelay = (i % 4) * 70 + 'ms';
+  io.observe(el);
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleAllowMixedLocalizations</key>
+	<true/>
+	<key>CFBundleDisplayName</key>
+	<!-- 兜底显示名。
+	     正常情况下由各语言的 InfoPlist.strings 覆盖（中文→小柴守站 / 英文→Hachi Stop）。
+	     但混合语言模式（CFBundleAllowMixedLocalizations=true）或系统语言没被覆盖时，
+	     会用这个值 —— 必须是**用户能看懂的名字**，
+	     不能是 PRODUCT_NAME（工程名 XiaoChaiStationGuard 会直接暴露给用户）。 -->
+	<string>Hachi Stop</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<!-- 自定义 URL scheme：锁屏 Live Activity 点按后用
+	     xiaochai://arrival?... 深链回主 App，主 App 收到后弹整屏 Got it 页。
+	     没有这一项，点 Live Activity 只会把 App 打开，不会弹提醒页。 -->
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>com.vic.xiaochai.guard.deeplink</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>xiaochai</string>
+			</array>
+		</dict>
+	</array>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>用于在锁屏乘车时接近目的地触发到站提醒，这是本 App 的核心功能。定位数据仅保存在你的设备上，不会上传。</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>用于在地图上显示当前位置并设置目的地。</string>
+	<key>NSSupportsLiveActivities</key>
+	<true/>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+	</dict>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>location</string>
+		<string>audio</string>
+	</array>
+	<key>UILaunchScreen</key>
+	<dict/>
+	<!-- iPad 多任务/分屏校验要求：TARGETED_DEVICE_FAMILY = 1,2（iPhone+iPad）时，
+	     必须显式声明支持的界面方向，否则 Distribute App 报
+	     "Invalid bundle. No orientations were specified"。
+	     四个方向全声明以满足 iPad multitasking 校验；SwiftUI 会自动适配横竖屏。 -->
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+</dict>
+</plist>

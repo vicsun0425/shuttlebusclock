@@ -1,0 +1,120 @@
+/* App name and common */
+"app.name" = "Hachi Stop";
+"tab.destinations" = "Stops";
+"tab.settings" = "Settings";
+
+/* Home */
+"home.title" = "Hachi Stop";
+"home.subtitle" = "Dozed off? Let Hachi wake you up";
+"home.myDestinations" = "My Stops";
+"home.add" = "Add";
+"home.addDestination" = "Add stop";
+"home.guarding" = "stops guarded";
+"home.allDay" = "All-day alert";
+
+/* Mascot states */
+"mascot.ready" = "Hachi is ready. Hop on and I'll take it from here";
+"mascot.riding" = "Hachi is dozing, watching the distance for you";
+"mascot.approaching" = "Hachi's up! Get ready to get off";
+"mascot.arrived" = "Safe arrival. Hachi can relax now";
+"badge.ready" = "Standby";
+"badge.riding" = "Guarding";
+"badge.approaching" = "Almost there";
+"badge.arrived" = "Arrived";
+"mascot.accessibility" = "Hachi status: %@";
+
+/* Weekdays */
+"weekday.everyday" = "Every day";
+"weekday.weekdays" = "Weekdays";
+"weekday.none" = "None";
+"weekday.prefix" = "";
+
+/* Alert modes */
+"mode.strongOnly" = "One alert";
+"mode.strongOnly.sub" = "Vibrates once at the set distance";
+
+/* Add screen */
+"add.title" = "Add stop";
+"add.editTitle" = "Edit stop";
+"add.cancel" = "Cancel";
+"add.dragMap" = "Drag map to fine-tune the spot";
+"add.searchPlaceholder" = "Search a place or address";
+"add.searchNoResult" = "No matching places found";
+"add.name" = "Name";
+"add.namePlaceholder" = "Home / Work / School";
+"add.address" = "Address";
+"add.addressPlaceholder" = "Optional, for easy recognition";
+"add.icon" = "Icon";
+"add.alertMode" = "Alert mode";
+"add.triggerDistance" = "Trigger distance";
+"add.destination" = "Destination";
+"add.timeWindow" = "Alert window";
+"add.onlyInWindow" = "Only alert during this window";
+"add.start" = "Start";
+"add.end" = "End";
+"add.to" = "to";
+"add.repeat" = "Repeat";
+"add.fallback" = "Time fallback";
+"add.fallback.desc" = "Alert on time even without GPS signal";
+"add.minutesEarlier" = "Earlier";
+"add.minutes" = "min";
+"add.save" = "Add stop";
+"add.saveEdit" = "Save changes";
+"add.unnamed" = "Untitled";
+
+/* Settings */
+"settings.title" = "Settings";
+"settings.alert" = "Alerts";
+"settings.vibration" = "Vibration intensity";
+"settings.soundAssist" = "Sound assist";
+"settings.fallback" = "Time fallback";
+"settings.fallback.desc" = "Still alert on time if GPS fails in tunnels";
+"settings.accessibility" = "Accessibility";
+"settings.bigText" = "Extra-large alert text";
+"settings.permissions" = "Permissions";
+"settings.location" = "Location";
+"settings.notification" = "Notifications";
+"settings.watch" = "Watch";
+"settings.connected" = "Connected";
+"settings.notConnected" = "Not connected";
+"settings.alwaysLocation" = "Enable \"Always\" location for background alerts";
+"settings.location.always" = "Always";
+"settings.location.inUse" = "While in use";
+"settings.location.off" = "Off";
+"settings.on" = "On";
+"settings.footer" = "Completely free · Fully local · No account needed";
+
+/* Full-screen alarm */
+"alarm.title" = "Hachi says: get off now";
+"alarm.close" = "Close alert";
+"alarm.getOff" = "Almost there, get ready";
+"alarm.distanceTo" = "Distance to destination";
+"alarm.vibrating" = "Vibrating continuously";
+"alarm.paused" = "Vibration paused";
+"alarm.vibrate" = "Vibrate";
+"alarm.hint" = "Get ready · Don't miss your stop";
+"alarm.swipeClose" = "Swipe up to dismiss";
+"alarm.snooze" = "Remind me in 5 min";
+"alarm.announcement" = "Almost there, get ready to get off, %@ kilometers to destination";
+"alarm.accessibility.distance" = "%.1f kilometers to destination";
+
+/* Fallback notification */
+"fallback.title" = "Hachi: time to get off?";
+"fallback.body" = "It's almost time for %@. If you're still on board, get ready";
+
+/* Watch */
+"watch.title" = "Hachi says: get off";
+"watch.distanceTo" = "To destination";
+"watch.vibrating" = "Vibrating";
+"watch.gotIt" = "Got it";
+"watch.standby" = "Hachi is dozing";
+"watch.standby.sub" = "Watching the distance";
+
+/* Live Activity */
+"live.remaining" = "To %@";
+"live.compact" = "To stop";
+"demo.destination" = "Sample: Riverside Station";
+"demo.destination.address" = "Wangjiang Road, Huangpu, Shanghai (demo data)";
+"add.fallback.willFireAt" = "Will remind once at %@";
+"add.alertDistance" = "Alert distance";
+"add.alertDistance.hint" = "Want to get off earlier? Set a larger distance, e.g. 3 km";

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  TestFlight / App Store 上传用的导出配置
+
+  用法（配合 upload_testflight.sh）：
+    xcodebuild -exportArchive \
+      -archivePath <path>.xcarchive \
+      -exportOptionsPlist Tools/ExportOptions.plist \
+      -exportPath /tmp/ipa_out
+
+  说明：
+  - method = app-store-connect → 产出可上传到 App Store Connect 的 IPA
+  - destination = upload → 直接触发上传（若只想拿 IPA 改成 export）
+  - signingStyle = automatic → 由 Xcode 自动管理证书与描述文件
+  - teamID 必须与 App Store Connect 里创建的 App 所属团队一致
+    当前工程：C4QUN943Q9（Cong Sun，个人开发者账号）
+  - manageAppVersionAndBuildNumber = false → 不让 Xcode 自动改版本号，
+    版本号由 project.yml 的 MARKETING_VERSION / CURRENT_PROJECT_VERSION 控制
+-->
+<plist version="1.0">
+<dict>
+	<key>method</key>
+	<string>app-store-connect</string>
+	<key>teamID</key>
+	<string>C4QUN943Q9</string>
+	<key>signingStyle</key>
+	<string>automatic</string>
+	<key>destination</key>
+	<string>export</string>
+	<key>uploadSymbols</key>
+	<true/>
+	<key>manageAppVersionAndBuildNumber</key>
+	<false/>
+	<key>uploadAssets</key>
+	<true/>
+</dict>
+</plist>

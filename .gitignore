@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Xcode 中间产物（源码与素材全保留）
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+/coverage/
+
+# Swift 包管理
+.build/
+Packages/
+Package.resolved
+
+# 依赖（如需备份可删掉这两行）
+Carthage/
+Pods/
+
+# IDE / 工具
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 临时文件
+*.tmp
+*.log

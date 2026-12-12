@@ -1,0 +1,4 @@
+/* en - localized Info.plist keys */
+CFBundleDisplayName = "Hachi Stop";
+NSLocationAlwaysAndWhenInUseUsageDescription = "Notifies you on the Lock Screen as you approach a saved destination. This is the app's core feature. Location data stays on your device and is never uploaded.";
+NSLocationWhenInUseUsageDescription = "Shows your current position on the map when you set a destination.";

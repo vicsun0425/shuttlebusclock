@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy Policy · Hachi Stop</title>
+<meta name="description" content="The complete privacy policy for Hachi Stop. This app does not collect, upload, or share any personal data. Apart from Check Update, it makes no network requests.">
+<meta name="theme-color" content="#0E1116" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="/"><img src="assets/icon.svg" alt="">Hachi Stop</a>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/faq-en">FAQ</a>
+      <a href="/terms">Terms</a>
+      <a href="/thirdparty">Third Parties</a>
+      <a href="/privacy" lang="zh-CN">中文版</a>
+    </div>
+  </div>
+</nav>
+
+<main class="doc">
+  <h1>Hachi Stop Privacy Policy</h1>
+  <div class="doc-meta">
+    Effective date: December 1, 2026<br>
+    Applies to: Hachi Stop V1.0 and later<br>
+    Developer: Vic Sun (vic.sun@outlook.com)
+  </div>
+
+  <div class="doc-note">
+    <strong>In one sentence:</strong> Hachi Stop is an arrival reminder app that runs <strong>entirely on your device</strong>.
+    We have no server, and we do not collect, upload, sell, or share any personal data.
+    The only exception is the optional "Check Update" button, which queries Apple for the latest version number — see Section 6.
+  </div>
+
+  <div class="doc-toc">
+    <p>Contents</p>
+    <ol>
+      <li><a href="#s1">What we collect</a></li>
+      <li><a href="#s2">Where information is stored</a></li>
+      <li><a href="#s3">What we do not do</a></li>
+      <li><a href="#s4">Permissions</a></li>
+      <li><a href="#s5">Third-party services and components</a></li>
+      <li><a href="#s6">The only network request: Check Update</a></li>
+      <li><a href="#s7">Retention and deletion</a></li>
+      <li><a href="#s8">Children's privacy</a></li>
+      <li><a href="#s9">Your rights</a></li>
+      <li><a href="#s10">Changes to this policy</a></li>
+      <li><a href="#s11">Contact us</a></li>
+    </ol>
+  </div>
+
+  <h2 id="s1">1. What we collect</h2>
+  <p><strong>We do not collect any personal information.</strong></p>
+  <p>Specifically, Hachi Stop does not collect, store on a server, or transmit:</p>
+  <ul>
+    <li>Your name, email address, phone number, or any identity marker</li>
+    <li>Your location data (processed locally on your device only — see Section 2)</li>
+    <li>Your destination names and coordinates</li>
+    <li>Device identifiers (such as IDFA, IDFV, or MAC address)</li>
+    <li>Usage analytics (taps, time spent, crash reports, etc.)</li>
+    <li>Contacts, calendars, photos, or clipboard contents</li>
+  </ul>
+  <p>The app has <strong>no account system</strong> — no registration and no sign-in. There is therefore no such thing as "your user data" in our hands: we never know who is using the app.</p>
+
+  <h2 id="s2">2. Where information is stored</h2>
+  <p>Destinations you add (name, coordinates, alert distance, active hours), language preference, and accessibility settings are <strong>stored locally on your own device</strong>, using iOS SwiftData and UserDefaults.</p>
+  <p>This data:</p>
+  <ul>
+    <li><strong>Stays on your device only</strong> — your iPhone, iPad, and Apple Watch</li>
+    <li><strong>Is never synced to our servers</strong> — we have no channel to receive it</li>
+    <li>Sync between your Apple devices (if you have enabled iCloud private database) is handled by <strong>Apple</strong> under Apple's own privacy policy, not by us</li>
+  </ul>
+  <p>Your live location comes from Apple's CoreLocation framework and is used only to calculate "how far you are from your destination" on your device. That calculation happens locally; coordinates are never sent anywhere.</p>
+
+  <h2 id="s3">3. What we do not do</h2>
+  <p>So you know exactly what to expect:</p>
+  <ul>
+    <li><strong>No ads</strong> — no ad SDKs, no banners, interstitials, or launch ads</li>
+    <li><strong>No analytics SDKs</strong> — no Firebase, Umeng, Sentry, Amplitude, or similar tools</li>
+    <li><strong>No tracking</strong> — we do not ask for App Tracking Transparency permission, do not use IDFA, and do not track you across apps</li>
+    <li><strong>No user profiling</strong> — no profiling, segmentation, or automated decision-making</li>
+    <li><strong>No data sales</strong> — we have no data to sell, because none is collected</li>
+    <li><strong>No passwords</strong> — so there is no password to leak</li>
+  </ul>
+
+  <h2 id="s4">4. Permissions</h2>
+  <p>Hachi Stop requests only the following system permissions, each for a core feature:</p>
+
+  <table class="doc-table">
+    <thead>
+      <tr><th>Permission</th><th>Purpose</th><th>Sent to us?</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>While Using location</strong></td>
+        <td>Show your current position while the app is open, help you pick a place on the map, and calculate the current distance</td>
+        <td>No — calculated locally</td>
+      </tr>
+      <tr>
+        <td><strong>Always Allow location</strong></td>
+        <td>While the screen is locked or the app is in the background, use geofencing to detect that you are near your destination and fire the arrival alert — the core feature of this app</td>
+        <td>No — calculated locally</td>
+      </tr>
+      <tr>
+        <td><strong>Notifications</strong></td>
+        <td>Show the arrival banner, play the chime, and start sustained vibration when you arrive</td>
+        <td>No</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>The app does not request camera, microphone, contacts, calendars, photos, Bluetooth beyond background refresh, or speech recognition access.</p>
+
+  <div class="doc-note">
+    <strong>You can turn any of these off at any time.</strong>
+    Go to iOS Settings → Privacy &amp; Security → Location Services → Hachi Stop.
+    With "Always" disabled, background arrival alerts will not fire (foreground use is unaffected).
+    With notifications disabled, the app cannot alert you on arrival.
+  </div>
+
+  <h2 id="s5">5. Third-party services and components</h2>
+  <p>This app <strong>integrates no third-party SDKs</strong> and uses no third-party analytics, advertising, crash reporting, or behavior tracking services.</p>
+  <p>It uses only Apple system frameworks, including CoreLocation (location), UserNotifications (notifications), ActivityKit (Live Activities), WatchConnectivity (Apple Watch), AVFoundation (alert sounds), and SwiftData (local storage).</p>
+  <p>See the <a href="/thirdparty">Third-Party Disclosure</a> for the full list.</p>
+
+  <h2 id="s6">6. The only network request: Check Update</h2>
+  <p>To be fully transparent, we call this out separately:</p>
+  <p>When you <strong>tap</strong> "Check Update" in Settings, the app makes one request to Apple's official iTunes Lookup API:</p>
+  <pre style="background:var(--bg-soft);border:1px solid var(--card-stroke);border-radius:var(--radius-sm);padding:14px 16px;overflow-x:auto;font-size:13px;color:var(--text-2);margin:14px 0;">https://itunes.apple.com/lookup?bundleId=com.vic.xiaochai.guard</pre>
+  <p>What that request does and contains:</p>
+  <ul>
+    <li><strong>Sent:</strong> one Bundle ID string (<code>com.vic.xiaochai.guard</code>) — the app's public identifier, containing no user information</li>
+    <li><strong>Purpose:</strong> retrieve the latest version number and App Store link to determine whether an update exists</li>
+    <li><strong>Recipient:</strong> Apple Inc. (<code>itunes.apple.com</code>); we cannot read or retain any part of the request</li>
+    <li><strong>Not sent:</strong> device identifiers, user ID, location, destination data, or anything else</li>
+    <li><strong>When:</strong> <strong>only when you tap the button</strong>. No background checks, no checks at launch</li>
+  </ul>
+  <p>Apart from this single, user-triggered version lookup, <strong>the app makes no network requests at any time</strong>. Other than UpdateChecker's call to Apple's lookup API, the app contains no networking code.</p>
+
+  <h2 id="s7">7. Retention and deletion</h2>
+  <ul>
+    <li>All local data lives on your device for as long as the app does</li>
+    <li><strong>Deleting the app deletes all your data</strong> — no need to contact us, and nothing is left behind</li>
+    <li>You can also delete individual destinations inside the app</li>
+    <li>Because we never receive data, there is no data "held by us" to delete</li>
+  </ul>
+
+  <h2 id="s8">8. Children's privacy</h2>
+  <p>Hachi Stop is not designed for children under 13, and we do not knowingly collect personal information from children. Since the app collects no personal information at all, this commitment holds for every user, including children.</p>
+  <p>If you are a guardian and are concerned your child has used the app, you can delete the app at any time to remove all data.</p>
+
+  <h2 id="s9">9. Your rights</h2>
+  <p>Because we collect no personal information, the rights most privacy laws grant — access, correction, deletion, export, and portability — are naturally satisfied in this app by accessing and editing your own local data.</p>
+  <p>If you have a question about this policy, or believe we have broken a promise, contact us directly and we will investigate and reply.</p>
+
+  <h2 id="s10">10. Changes to this policy</h2>
+  <p>If this policy changes materially (for example, if the app gains a networked feature), we will:</p>
+  <ul>
+    <li>Update the "Effective date" on this page</li>
+    <li>Post a notice in the app's Settings page</li>
+  </ul>
+  <p>Please check the policy version before updating the app. We do not apply changes retroactively to earlier versions.</p>
+
+  <h2 id="s11">11. Contact us</h2>
+  <p>For questions, feedback, or complaints about this privacy policy:</p>
+  <p style="font-size:16px;">
+    <a href="mailto:vic.sun@outlook.com?subject=Privacy%20Policy%20Question">vic.sun@outlook.com</a>
+  </p>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-copy">
+      © 2026 Hachi Stop<br>
+      <a href="mailto:vic.sun@outlook.com">vic.sun@outlook.com</a>
+    </div>
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="/faq-en">FAQ</a>
+      <a href="/terms">Terms</a>
+      <a href="/thirdparty">Third Parties</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

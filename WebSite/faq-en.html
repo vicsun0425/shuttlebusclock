@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FAQ · Hachi Stop</title>
+<meta name="description" content="Answers about permissions, missed alerts, privacy, battery use, and compatibility for Hachi Stop.">
+<meta name="theme-color" content="#0E1116" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="/"><img src="assets/icon.svg" alt="">Hachi Stop</a>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/privacy-en">Privacy Policy</a>
+      <a href="/terms">Terms</a>
+      <a href="/thirdparty">Third Parties</a>
+      <a href="/faq" lang="zh-CN">中文版</a>
+    </div>
+  </div>
+</nav>
+
+<section style="padding-bottom:20px;">
+  <div class="wrap">
+    <div class="sec-head reveal" style="margin-bottom:34px;">
+      <h2 style="margin-top:36px;">Frequently Asked Questions</h2>
+      <p>About permissions, missed alerts, privacy, and compatibility.</p>
+    </div>
+
+    <div class="faq reveal">
+
+      <h3 style="font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--text-3);margin:34px 0 4px;">Basics</h3>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Is Hachi Stop free? Are there in-app purchases?</button>
+        <div class="faq-a"><div class="faq-a-inner">
+          Completely free. No subscription, no one-time payment, no ads, and no in-app purchases. No account needed — just open the app.
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Which devices are supported?</button>
+        <div class="faq-a"><div class="faq-a-inner">
+          Requires <strong>iOS 17 or later</strong>. Live Activities on the Lock Screen and in the Dynamic Island require iPhone 14 Pro or newer
+          (older iPhones still get notification alerts). The Apple Watch app requires <strong>watchOS 10 or later</strong>.
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Do I need an Apple Watch?</button>
+        <div class="faq-a"><div class="faq-a-inner">
+          No. The Watch app is an <strong>optional enhancement</strong>: with a Watch you get an extra vibration on arrival; without one, the iPhone app is fully functional.
+          That said, if your phone stays in a pocket or bag, the Watch makes alerts noticeably more reliable.
+        </div></div>
+      </div>
+
+      <h3 style="font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--text-3);margin:34px 0 4px;">Permissions</h3>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Why does it need "Always Allow" location? Is "While Using" not enough?</button>
+        <div class="faq-a"><div class="faq-a-inner">
+          Because arrival alerts fire <strong>when your screen is locked and the app is in the background</strong> — that is the whole point of the app.
+          Only "Always Allow" lets iOS wake the app via geofencing in the background.<br>
+          "While Using" is fine for foreground testing, but will not work during a real commute.<br>
+          <strong>To turn it off:</strong> iOS Settings → Privacy &amp; Security → Location Services → Hachi Stop.
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Why does it also need notification permission?</button>
+        <div class="faq-a"><div class="faq-a-inner">
+          The arrival banner, chime, and sustained vibration all depend on notification permission and your Focus settings.
+          Without it, the app will still try to vibrate, but you will not get a banner.
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Will it drain my battery?</button>
+        <div class="faq-a"><div class="faq-a-inner">
+          The app uses <strong>system geofencing</strong>, not continuous GPS tracking — iOS monitors the regions at system level and rarely wakes the app.
+          Battery use is comparable to an ordinary app and well below a navigation app.<br>
+          With the time-based backup enabled, a few extra location checks happen during your set hours: slightly more usage, but negligible.
+        </div></div>
+      </div>
+
+      <h3 style="font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--text-3);margin:34px 0 4px;">Missed alerts</h3>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">I arrived but got no alert. Why?</button>
+        <div class="faq-a"><div class="faq-a-inner">
+          Check in this order (most common first):
+          <ul>
+            <li><strong>Is "Always Allow" on?</strong> "While Using" will not trigger in the background</li>
+            <li><strong>Are notifications allowed?</strong> Also check Focus / Do Not Disturb</li>
+            <li><strong>Is the active-hours window right?</strong> If you set hours, alerts fire only inside them</li>
+            <li><strong>Is the alert distance sensible?</strong> 0.5 km may be too tight if you take a detour on foot</li>
+            <li><strong>Have you been near the destination for a long time?</strong> iOS geofences need you to <strong>leave</strong> before they re-arm — if you are at the office all day, you may not get a second alert that day</li>
+          </ul>
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Will it work in a subway tunnel?</button>
+        <div class="faq-a"><div class="faq-a-inner">
+          GPS is lost in tunnels, so the app offers a <strong>time-based backup</strong>: at your configured time it still reminds you.
+          Turn that on and use it together with the station announcement.
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Lock Screen card or Dynamic Island not showing?</button>
+        <div class="faq-a"><div class="faq-a-inner">
+          Live Activities need iOS 17+ and a supporting model (iPhone 14 Pro or newer). Please confirm:<br>
+          <ul>
+            <li>Settings → Notifications → Hachi Stop → Live Activities is on</li>
+            <li>At least one destination is added and you are inside its active hours</li>
+            <li>Focus mode is not blocking Live Activities</li>
+          </ul>
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">The alert keeps vibrating and won't stop.</button>
+        <div class="faq-a"><div class="faq-a-inner">
+          That is by design — it keeps alerting until you tap "Got it" so you do not miss your stop.
+          If you need a brief reprieve, tap <strong>"Remind me in 5 minutes"</strong>.
+          Alert duration can be adjusted in Settings.
+        </div></div>
+      </div>
+
+      <h3 style="font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--text-3);margin:34px 0 4px;">Privacy</h3>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Does the app access the internet?</button>
+        <div class="faq-a"><div class="faq-a-inner">
+          Only when you <strong>tap "Check Update"</strong>, which queries Apple's official API once for the latest version.
+          That request sends only the app's Bundle ID and no user information.<br>
+          <strong>Otherwise the app makes no network requests at all</strong> — no upload of location, destinations, or device identifiers.
+          You can use it in Airplane Mode with <strong>all features working</strong>.
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Can you see my location data?</button>
+        <div class="faq-a"><div class="faq-a-inner">
+          No. We have no server and no channel to receive data. Your destinations and live location are processed only on your device.<br>
+          More strongly: <strong>we do not even know who installed the app</strong> — there is no account and no analytics SDK.
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">How do I delete all my data?</button>
+        <div class="faq-a"><div class="faq-a-inner">
+          <strong>Just delete the app.</strong> All data is local and is removed on uninstall — no need to contact us.
+          You can also delete individual destinations inside the app.
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Can I use it offline?</button>
+        <div class="faq-a"><div class="faq-a-inner">
+          Yes — that is the normal state. The whole app works without a connection. Only the "Check Update" button needs internet; if you never tap it, you are fully offline.
+        </div></div>
+      </div>
+
+      <h3 style="font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--text-3);margin:34px 0 4px;">Accessibility &amp; use</h3>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">What is Care Mode?</button>
+        <div class="faq-a"><div class="faq-a-inner">
+          A single switch that turns the whole app into a large-text layout: bigger type, higher contrast, larger tap targets,
+          a step-by-step add-destination wizard with one big button per step, and no mascot illustrations.
+          Lock Screen notifications and the Apple Watch also switch to the large-text layout.<br>
+          It is designed for people with low vision or limited dexterity, and for older family members.
+          One switch controls everything and your data is shared — toggle it any time without losing anything.
+          It works especially well together with iOS Bold Text and Increased Contrast.
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Can I set up multiple destinations?</button>
+        <div class="faq-a"><div class="faq-a-inner">
+          Yes. Each destination has its own name, icon, alert distance, and active hours, and can be paused individually.<br>
+          Note: iOS caps the number of geofences per app (roughly 20). Beyond that, some destinations may not trigger — prioritise the ones you use most.
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Which languages are supported?</button>
+        <div class="faq-a"><div class="faq-a-inner">
+          <strong>Simplified Chinese, English, Japanese, and Korean</strong>. Switch in Settings → Language, independently of your system language. Changes apply immediately.
+        </div></div>
+      </div>
+
+      <h3 style="font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--text-3);margin:34px 0 4px;">Other</h3>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">How do I report a problem?</button>
+        <div class="faq-a"><div class="faq-a-inner">
+          Email <a href="mailto:vic.sun@outlook.com?subject=Hachi%20Stop%20Feedback">vic.sun@outlook.com</a> with your device model, iOS version, and a description of what happened.
+          Screenshots of the relevant screen help, but please note that the in-app Diagnostics page exists only in development builds and is not present in the App Store version.
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">How do I check for updates?</button>
+        <div class="faq-a"><div class="faq-a-inner">
+          Settings → About → Check Update. The app asks Apple's official API for the latest version and, if one exists, offers to open the App Store.<br>
+          This is the <strong>only</strong> action in the app that uses the network.
+        </div></div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-copy">
+      © 2026 Hachi Stop<br>
+      <a href="mailto:vic.sun@outlook.com">vic.sun@outlook.com</a>
+    </div>
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="/privacy-en">Privacy Policy</a>
+      <a href="/terms">Terms</a>
+      <a href="/thirdparty">Third Parties</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.faq-q').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var item = btn.parentElement;
+    var wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(function (o) {
+      o.classList.remove('open');
+      o.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+    });
+    if (!wasOpen) {
+      item.classList.add('open');
+      btn.setAttribute('aria-expanded', 'true');
+    }
+  });
+});
+var io = new IntersectionObserver(function (entries) {
+  entries.forEach(function (e) {
+    if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+  });
+}, { threshold: 0.05 });
+document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+</script>
+
+</body>
+</html>

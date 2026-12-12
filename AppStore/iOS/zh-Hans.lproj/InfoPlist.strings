@@ -1,0 +1,4 @@
+/* zh-Hans - localized Info.plist keys */
+CFBundleDisplayName = "小柴守站";
+NSLocationAlwaysAndWhenInUseUsageDescription = "用于在接近已保存的目的地时，通过锁屏提醒你到站。这是本 App 的核心功能。定位数据仅保存在你的设备上，不会上传。";
+NSLocationWhenInUseUsageDescription = "用于在地图上显示当前位置并设置目的地。";

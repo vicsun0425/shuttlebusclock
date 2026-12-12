@@ -1,0 +1,120 @@
+/* 앱 이름 및 공통 */
+"app.name" = "Hachi Stop";
+"tab.destinations" = "정류장";
+"tab.settings" = "설정";
+
+/* 홈 */
+"home.title" = "Hachi Stop";
+"home.subtitle" = "잠들어 놓쳤나요? Hachi가 깨워줄게요";
+"home.myDestinations" = "내 정류장";
+"home.add" = "추가";
+"home.addDestination" = "정류장 추가";
+"home.guarding" = "개 정류장 감시 중";
+"home.allDay" = "종일 알림";
+
+/* Hachi 상태 */
+"mascot.ready" = "Hachi 준비 완료. 탑승하면 맡겨주세요";
+"mascot.riding" = "Hachi가 졸고 있어요. 거리를 지켜볼게요";
+"mascot.approaching" = "Hachi가 깼어요! 내릴 준비하세요";
+"mascot.arrived" = "안전하게 도착. Hachi도 안심했어요";
+"badge.ready" = "대기 중";
+"badge.riding" = "감시 중";
+"badge.approaching" = "곧 도착";
+"badge.arrived" = "도착 완료";
+"mascot.accessibility" = "Hachi 상태: %@";
+
+/* 요일 */
+"weekday.everyday" = "매일";
+"weekday.weekdays" = "평일";
+"weekday.none" = "선택 안 함";
+"weekday.prefix" = "";
+
+/* 알림 모드 */
+"mode.strongOnly" = "한 번 알림";
+"mode.strongOnly.sub" = "설정한 거리에서 한 번 진동";
+
+/* 추가 화면 */
+"add.title" = "정류장 추가";
+"add.editTitle" = "정류장 편집";
+"add.cancel" = "취소";
+"add.dragMap" = "지도를 움직여 위치 미세 조정";
+"add.searchPlaceholder" = "장소 또는 주소 검색";
+"add.searchNoResult" = "일치하는 장소가 없습니다";
+"add.name" = "이름";
+"add.namePlaceholder" = "집 / 회사 / 학교";
+"add.address" = "주소";
+"add.addressPlaceholder" = "선택 사항, 구분용";
+"add.icon" = "아이콘";
+"add.alertMode" = "알림 모드";
+"add.triggerDistance" = "알림 거리";
+"add.destination" = "목적지";
+"add.timeWindow" = "알림 시간대";
+"add.onlyInWindow" = "이 시간대에만 알림";
+"add.start" = "시작";
+"add.end" = "종료";
+"add.to" = "~";
+"add.repeat" = "반복";
+"add.fallback" = "시간 백업";
+"add.fallback.desc" = "GPS 신호 없이도 시간에 맞춰 알림";
+"add.minutesEarlier" = "";
+"add.minutes" = "분 전";
+"add.save" = "정류장 추가";
+"add.saveEdit" = "변경 저장";
+"add.unnamed" = "이름 없음";
+
+/* 설정 */
+"settings.title" = "설정";
+"settings.alert" = "알림";
+"settings.vibration" = "진동 강도";
+"settings.soundAssist" = "소리 보조";
+"settings.fallback" = "시간 백업";
+"settings.fallback.desc" = "터널에서 GPS가 끊겨도 시간에 맞춰 알림";
+"settings.accessibility" = "접근성";
+"settings.bigText" = "큰 글씨 알림";
+"settings.permissions" = "권한";
+"settings.location" = "위치";
+"settings.notification" = "알림";
+"settings.watch" = "워치";
+"settings.connected" = "연결됨";
+"settings.notConnected" = "연결 안 됨";
+"settings.alwaysLocation" = "백그라운드 알림을 위해 '항상' 허용";
+"settings.location.always" = "항상 허용";
+"settings.location.inUse" = "사용 중에만";
+"settings.location.off" = "꺼짐";
+"settings.on" = "켜짐";
+"settings.footer" = "완전 무료 · 전부 로컬 · 계정 불필요";
+
+/* 전체 화면 알림 */
+"alarm.title" = "Hachi가 하차를 알려요";
+"alarm.close" = "알림 닫기";
+"alarm.getOff" = "곧 도착, 내릴 준비하세요";
+"alarm.distanceTo" = "목적지까지";
+"alarm.vibrating" = "진동 중";
+"alarm.paused" = "진동 일시정지";
+"alarm.vibrate" = "진동";
+"alarm.hint" = "내릴 준비를 · 놓치지 마세요";
+"alarm.swipeClose" = "위로 밀어 닫기";
+"alarm.snooze" = "5분 후 다시 알림";
+"alarm.announcement" = "곧 도착입니다. 내릴 준비하세요. 목적지까지 %@ 킬로미터";
+"alarm.accessibility.distance" = "목적지까지 %.1f 킬로미터";
+
+/* 백업 알림 */
+"fallback.title" = "Hachi: 내릴 시간인가요?";
+"fallback.body" = "%@ 도착 시간이 가까워요. 아직 타고 있다면 준비하세요";
+
+/* Watch */
+"watch.title" = "Hachi가 하차를 알려요";
+"watch.distanceTo" = "목적지까지";
+"watch.vibrating" = "진동 중";
+"watch.gotIt" = "확인";
+"watch.standby" = "Hachi가 졸고 있어요";
+"watch.standby.sub" = "거리를 지켜볼게요";
+
+/* Live Activity */
+"live.remaining" = "%@ 까지";
+"live.compact" = "목적지까지";
+"demo.destination" = "샘플: 난강역";
+"demo.destination.address" = "상하이시 황푸구 왕강로 (데모 데이터)";
+"add.fallback.willFireAt" = "%@ 에 한 번 알림";
+"add.alertDistance" = "알림 거리";
+"add.alertDistance.hint" = "일찍 내리려면 거리를 크게 (예: 3km)";

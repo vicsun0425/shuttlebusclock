@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>隐私政策 · 小柴守站</title>
+<meta name="description" content="小柴守站的完整隐私政策。本 App 不收集、不上传、不共享任何个人数据。除「检查更新」功能外，App 不发起任何网络请求。">
+<meta name="theme-color" content="#0E1116" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="/"><img src="assets/icon.svg" alt="">小柴守站</a>
+    <div class="nav-links">
+      <a href="/">首页</a>
+      <a href="/faq">常见问题</a>
+      <a href="/terms">用户协议</a>
+      <a href="/thirdparty">第三方清单</a>
+    </div>
+  </div>
+</nav>
+
+<main class="doc">
+  <h1>小柴守站 隐私政策</h1>
+  <div class="doc-meta">
+    生效日期：2026 年 12 月 1 日<br>
+    适用版本：小柴守站 / Hachi守站 V1.0 及以后<br>
+    开发者：Vic Sun（vic.sun@outlook.com）
+  </div>
+
+  <div class="doc-note">
+    <strong>一句话总结：</strong>小柴守站是一个<strong>完全在你的设备上本地运行</strong>的到站提醒工具。
+    我们没有服务器，不收集、不上传、不出售、不共享任何个人数据。
+    唯一的例外是「检查更新」功能会向 Apple 查询一次最新版本号 —— 详见第 6 节。
+  </div>
+
+  <div class="doc-toc">
+    <p>目录</p>
+    <ol>
+      <li><a href="#s1">我们收集哪些信息</a></li>
+      <li><a href="#s2">信息存储在哪里</a></li>
+      <li><a href="#s3">我们不做什么</a></li>
+      <li><a href="#s4">权限说明</a></li>
+      <li><a href="#s5">第三方服务与组件</a></li>
+      <li><a href="#s6">唯一的网络请求：检查更新</a></li>
+      <li><a href="#s7">数据保留与删除</a></li>
+      <li><a href="#s8">儿童隐私</a></li>
+      <li><a href="#s9">你的权利</a></li>
+      <li><a href="#s10">政策变更</a></li>
+      <li><a href="#s11">联系我们</a></li>
+    </ol>
+  </div>
+
+  <h2 id="s1">1. 我们收集哪些信息</h2>
+  <p><strong>我们不收集任何个人信息。</strong></p>
+  <p>具体来说，小柴守站不会收集、不会存储在服务器上、也不会传输：</p>
+  <ul>
+    <li>你的姓名、邮箱地址、电话号码或任何身份标识</li>
+    <li>你的位置数据（仅在你的设备本地处理，见第 2 节）</li>
+    <li>你的目的地名称与坐标</li>
+    <li>设备标识符（如 IDFA、IDFV、MAC 地址）</li>
+    <li>使用行为数据（点击、停留时长、崩溃统计等）</li>
+    <li>通讯录、日历、照片、剪贴板内容</li>
+  </ul>
+  <p>本 App <strong>没有账号体系</strong>，不需要注册或登录，因此也不存在"用户数据"这一概念 —— 我们从不知道是谁在使用这个 App。</p>
+
+  <h2 id="s2">2. 信息存储在哪里</h2>
+  <p>你在 App 中添加的目的地（名称、坐标、提醒距离、提醒时段）、语言偏好、可读性模式设置等<strong>全部存储在你自己的设备本地</strong>，具体通过 iOS 系统的 SwiftData 与 UserDefaults 机制实现。</p>
+  <p>这些数据：</p>
+  <ul>
+    <li><strong>只存在于你的设备上</strong>，包括 iPhone、iPad 与 Apple Watch</li>
+    <li><strong>不会同步到我们的服务器</strong> —— 我们没有接收这些数据的通道</li>
+    <li>Apple 设备之间的同步（如你启用了 iCloud 私有数据库）由 <strong>Apple</strong> 的服务处理，遵循 Apple 自己的隐私政策，不经过我们</li>
+  </ul>
+  <p>你的实时位置由系统的 CoreLocation 框架提供，仅用于在本地计算"你与目的地的距离"，判断是否该触发提醒。该计算在你的设备上完成，位置坐标不会被发送出去。</p>
+
+  <h2 id="s3">3. 我们不做什么</h2>
+  <p>为了让你对这台 App 有明确的预期，我们明确承诺：</p>
+  <ul>
+    <li><strong>没有广告</strong> —— 不接入任何广告 SDK，不展示横幅、插屏或开屏广告</li>
+    <li><strong>没有第三方统计 SDK</strong> —— 不使用 Firebase、友盟、Sentry、Amplitude 等任何分析工具</li>
+    <li><strong>没有追踪</strong> —— 不请求 App Tracking Transparency 授权，不使用 IDFA，不做跨 App 追踪</li>
+    <li><strong>没有用户画像</strong> —— 不做画像、不做人群划分、不做任何形式的自动化决策</li>
+    <li><strong>没有数据出售</strong> —— 我们没有数据可以出售，因为没有数据被收集</li>
+    <li><strong>没有账号密码</strong> —— 也就意味着没有密码泄露风险</li>
+  </ul>
+
+  <h2 id="s4">4. 权限说明</h2>
+  <p>小柴守站只请求以下系统权限，每一项都是为了核心功能：</p>
+
+  <table class="doc-table">
+    <thead>
+      <tr><th>权限</th><th>用途</th><th>是否会传到我们这里</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>使用期间允许定位</strong></td>
+        <td>在 App 打开时显示当前位置、帮助你在地图上选择目的地、计算当前距离</td>
+        <td>否，仅本地计算</td>
+      </tr>
+      <tr>
+        <td><strong>始终允许定位</strong></td>
+        <td>在锁屏或 App 处于后台时，通过地理围栏判断你是否已接近目的地并触发到站提醒 —— 这是本 App 的核心功能</td>
+        <td>否，仅本地计算</td>
+      </tr>
+      <tr>
+        <td><strong>通知</strong></td>
+        <td>到站时推送提醒横幅、播放提示音、发起持续震动</td>
+        <td>否</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>App 未请求以下权限：相机、麦克风、通讯录、日历、照片、后台刷新以外的蓝牙、语音识别等。</p>
+
+  <div class="doc-note">
+    <strong>你可以随时关闭这些权限。</strong>
+    路径：iOS 设置 → 隐私与安全性 → 定位服务 → 小柴守站。
+    关闭"始终定位"后，App 在后台将无法触发到站提醒（前台使用不受影响）。
+    关闭通知后，App 将无法在到站时提醒你。
+  </div>
+
+  <h2 id="s5">5. 第三方服务与组件</h2>
+  <p>本 App <strong>不集成任何第三方 SDK</strong>，不使用任何第三方数据分析、广告、崩溃上报或用户行为追踪服务。</p>
+  <p>App 仅使用 Apple 提供的系统框架，包括 CoreLocation（定位）、UserNotifications（通知）、ActivityKit（实时活动）、WatchConnectivity（手表联动）、AVFoundation（提示音播放）、SwiftData（本地数据存储）。</p>
+  <p>完整的第三方信息收集清单见 <a href="/thirdparty">《第三方信息收集清单》</a>。</p>
+
+  <h2 id="s6">6. 唯一的网络请求：检查更新</h2>
+  <p>为了保持诚实，我们单独说明这一点：</p>
+  <p>当你<strong>主动点击</strong>设置页中的「检查更新」按钮时，App 会向 Apple 官方的 iTunes Lookup 接口发起一次请求：</p>
+  <pre style="background:var(--bg-soft);border:1px solid var(--card-stroke);border-radius:var(--radius-sm);padding:14px 16px;overflow-x:auto;font-size:13px;color:var(--text-2);margin:14px 0;">https://itunes.apple.com/lookup?bundleId=com.vic.xiaochai.guard</pre>
+  <p>该请求的行为与内容如下：</p>
+  <ul>
+    <li><strong>发送的内容：</strong>仅一个 Bundle ID 字符串（<code>com.vic.xiaochai.guard</code>）—— 这是 App 的公开标识符，不含任何用户信息</li>
+    <li><strong>目的：</strong>获取 App Store 上该 App 的最新版本号与商店链接，用于判断是否有新版本</li>
+    <li><strong>接收方：</strong>Apple Inc.（<code>itunes.apple.com</code>），我们无法读取、也无法留存该请求的任何内容</li>
+    <li><strong>不会发送：</strong>设备标识符、用户 ID、位置、目的地数据或任何其他信息</li>
+    <li><strong>触发时机：</strong><strong>仅在你点击按钮时</strong>。App 不在后台自动检查更新，不在启动时检查更新</li>
+  </ul>
+  <p>除了上述这一次的、仅在你主动触发时发生的版本号查询，<strong>本 App 在任何时候都不会发起任何网络请求</strong>。App 内不包含 URLSession、URLRequest 或任何其他网络调用代码。</p>
+
+  <h2 id="s7">7. 数据保留与删除</h2>
+  <ul>
+    <li>所有本地数据保存在你的设备上，随 App 的存在而存在</li>
+    <li><strong>删除 App 即删除全部数据</strong>，无需联系我们，也不会有任何残留</li>
+    <li>你也可以在 App 内逐条删除单个目的地</li>
+    <li>因为我们从不接收数据，所以不存在"我们持有的数据需要删除"的情况</li>
+  </ul>
+
+  <h2 id="s8">8. 儿童隐私</h2>
+  <p>小柴守站不面向 13 周岁以下儿童设计，也不 knowingly（明知地）收集儿童的个人信息。由于 App 不收集任何个人信息，这一承诺对所有用户（包括儿童）自动成立。</p>
+  <p>如果你是监护人并担心孩子使用了本 App，可以随时在设备上删除 App 来移除全部数据。</p>
+
+  <h2 id="s9">9. 你的权利</h2>
+  <p>由于我们不收集个人信息，绝大多数隐私法规赋予用户的"访问、纠正、删除、导出、可携带"等权利，在本 App 上自然成立 —— 通过访问和修改设备上的本地数据即可实现。</p>
+  <p>如果你对本政策有任何疑问，或认为我们违反了承诺，可以直接联系我们，我们会核查并回复。</p>
+
+  <h2 id="s10">10. 政策变更</h2>
+  <p>若本政策发生实质性变更（例如 App 新增了会联网的功能），我们会：</p>
+  <ul>
+    <li>在本页面更新"生效日期"</li>
+    <li>在 App 的设置页中给出提示</li>
+  </ul>
+  <p>请在更新 App 版本前确认政策版本。我们不会追溯性地改变此前版本的描述。</p>
+
+  <h2 id="s11">11. 联系我们</h2>
+  <p>如果你对本隐私政策有任何疑问、意见或投诉，请联系：</p>
+  <p style="font-size:16px;">
+    <a href="mailto:vic.sun@outlook.com?subject=隐私政策咨询">vic.sun@outlook.com</a>
+  </p>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-copy">
+      © 2026 小柴守站 · Hachi守站<br>
+      <a href="mailto:vic.sun@outlook.com">vic.sun@outlook.com</a>
+    </div>
+    <div class="footer-links">
+      <a href="/">首页</a>
+      <a href="/faq">常见问题</a>
+      <a href="/terms">用户协议</a>
+      <a href="/thirdparty">第三方清单</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

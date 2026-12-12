@@ -1,0 +1,4 @@
+/* ko - localized Info.plist keys */
+CFBundleDisplayName = "Hachi Stop";
+NSLocationAlwaysAndWhenInUseUsageDescription = "저장한 목적지에 가까워지면 잠금 화면에서 알려드려요. 앱의 핵심 기능입니다. 위치 정보는 기기에만 저장되며 전송되지 않습니다.";
+NSLocationWhenInUseUsageDescription = "목적지를 설정할 때 지도에 현재 위치를 표시하는 데 사용합니다.";

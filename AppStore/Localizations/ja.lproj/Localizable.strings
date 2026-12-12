@@ -1,0 +1,120 @@
+/* アプリ名・共通 */
+"app.name" = "Hachi Stop";
+"tab.destinations" = "停留所";
+"tab.settings" = "設定";
+
+/* ホーム */
+"home.title" = "Hachi Stop";
+"home.subtitle" = "寝過ごした？Hachiが起こすよ";
+"home.myDestinations" = "マイ停留所";
+"home.add" = "追加";
+"home.addDestination" = "停留所を追加";
+"home.guarding" = "件の停留所を監視中";
+"home.allDay" = "終日通知";
+
+/* Hachiステータス */
+"mascot.ready" = "Hachiは準備完了。乗ったらお任せください";
+"mascot.riding" = "Hachiは居眠り中、距離を見守ってるよ";
+"mascot.approaching" = "Hachiが起きた！降りる準備をしてね";
+"mascot.arrived" = "無事に到着、Hachiもひと安心";
+"badge.ready" = "待機中";
+"badge.riding" = "監視中";
+"badge.approaching" = "まもなく到着";
+"badge.arrived" = "到着済み";
+"mascot.accessibility" = "Hachiの状態：%@";
+
+/* 曜日 */
+"weekday.everyday" = "毎日";
+"weekday.weekdays" = "平日";
+"weekday.none" = "未選択";
+"weekday.prefix" = "";
+
+/* 通知モード */
+"mode.strongOnly" = "1回通知";
+"mode.strongOnly.sub" = "設定距離で1回バイブ";
+
+/* 追加画面 */
+"add.title" = "停留所を追加";
+"add.editTitle" = "停留所を編集";
+"add.cancel" = "キャンセル";
+"add.dragMap" = "地図を動かして位置を微調整";
+"add.searchPlaceholder" = "場所や住所を検索";
+"add.searchNoResult" = "該当する場所がありません";
+"add.name" = "名前";
+"add.namePlaceholder" = "家 / 会社 / 学校";
+"add.address" = "住所";
+"add.addressPlaceholder" = "任意、判別用";
+"add.icon" = "アイコン";
+"add.alertMode" = "通知モード";
+"add.triggerDistance" = "通知距離";
+"add.destination" = "目的地";
+"add.timeWindow" = "通知時間帯";
+"add.onlyInWindow" = "この時間帯のみ通知";
+"add.start" = "開始";
+"add.end" = "終了";
+"add.to" = "～";
+"add.repeat" = "繰り返し";
+"add.fallback" = "時間フォールバック";
+"add.fallback.desc" = "GPS が届かない時も時間で通知";
+"add.minutesEarlier" = "前";
+"add.minutes" = "分";
+"add.save" = "停留所を追加";
+"add.saveEdit" = "変更を保存";
+"add.unnamed" = "名称未設定";
+
+/* 設定 */
+"settings.title" = "設定";
+"settings.alert" = "通知";
+"settings.vibration" = "バイブの強さ";
+"settings.soundAssist" = "サウンド補助";
+"settings.fallback" = "時間フォールバック";
+"settings.fallback.desc" = "トンネルで GPS が効かない時も時間で通知";
+"settings.accessibility" = "アクセシビリティ";
+"settings.bigText" = "特大フォント通知";
+"settings.permissions" = "権限";
+"settings.location" = "位置情報";
+"settings.notification" = "通知";
+"settings.watch" = "Watch";
+"settings.connected" = "接続済み";
+"settings.notConnected" = "未接続";
+"settings.alwaysLocation" = "バックグラウンド通知のため「常に」を許可";
+"settings.location.always" = "常に許可";
+"settings.location.inUse" = "使用中のみ";
+"settings.location.off" = "オフ";
+"settings.on" = "オン";
+"settings.footer" = "完全無料・すべてローカル・アカウント不要";
+
+/* 全画面通知 */
+"alarm.title" = "Hachiが降車をお知らせ";
+"alarm.close" = "通知を閉じる";
+"alarm.getOff" = "まもなく到着、降りる準備を";
+"alarm.distanceTo" = "目的地まで";
+"alarm.vibrating" = "バイブ継続中";
+"alarm.paused" = "バイブ一時停止";
+"alarm.vibrate" = "バイブ";
+"alarm.hint" = "降りる準備を・寝過ごさないで";
+"alarm.swipeClose" = "上にスワイプして閉じる";
+"alarm.snooze" = "5分後に再通知";
+"alarm.announcement" = "まもなく到着です。降りる準備を。目的地まで %@ キロ";
+"alarm.accessibility.distance" = "目的地まで %.1f キロ";
+
+/* フォールバック通知 */
+"fallback.title" = "Hachi：降りる時間ですか？";
+"fallback.body" = "%@ の到着時間が近づいています。まだ乗っているなら準備を";
+
+/* Watch */
+"watch.title" = "Hachiが降車をお知らせ";
+"watch.distanceTo" = "目的地まで";
+"watch.vibrating" = "バイブ中";
+"watch.gotIt" = "わかった";
+"watch.standby" = "Hachiは居眠り中";
+"watch.standby.sub" = "距離を見守ってるよ";
+
+/* Live Activity */
+"live.remaining" = "%@ まで";
+"live.compact" = "目的地まで";
+"demo.destination" = "サンプル：川沿駅";
+"demo.destination.address" = "上海市黄浦区王江路（デモデータ）";
+"add.fallback.willFireAt" = "%@ に一度お知らせします";
+"add.alertDistance" = "通知距離";
+"add.alertDistance.hint" = "早めに降りたい場合は距離を大きく（例：3km）";

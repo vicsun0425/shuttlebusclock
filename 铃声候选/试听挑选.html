@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>到站铃声 · 水滴风铃加长版</title>
+<style>
+  :root{--bg:#12100e;--card:#1e1b17;--accent:#ffb020;--text:#f2ece2;--sub:#a89f92;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC",sans-serif;padding:32px 20px;line-height:1.6}
+  .wrap{max-width:720px;margin:0 auto}
+  h1{font-size:26px;margin:0 0 6px;color:var(--accent)}
+  .lead{color:var(--sub);font-size:14px;margin-bottom:20px}
+  .note{background:#2a241a;border:1px solid #4a3c22;border-radius:12px;padding:14px 16px;font-size:13px;color:#e8d9b8;margin-bottom:22px}
+  .note b{color:var(--accent)}
+  .item{background:var(--card);border:1px solid #332f28;border-radius:16px;padding:18px 20px;margin-bottom:14px;display:flex;align-items:center;gap:16px;transition:border .2s}
+  .item:hover{border-color:#6b5630}
+  .item.pick{border-color:#8a6a2c;background:#241d12}
+  .num{font-size:28px;font-weight:700;color:var(--accent);width:36px;text-align:center;flex:none}
+  .info{flex:1;min-width:0}
+  .name{font-size:17px;font-weight:600;margin-bottom:3px}
+  .desc{font-size:12px;color:var(--sub)}
+  .tag{display:inline-block;font-size:11px;color:#12100e;background:var(--accent);border-radius:20px;padding:1px 9px;margin-left:8px;vertical-align:2px;font-weight:700}
+  audio{width:180px;flex:none}
+  @media(max-width:560px){.item{flex-wrap:wrap}audio{width:100%;margin-top:8px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>水滴风铃 · 加长版</h1>
+  <p class="lead">你挑中的是第 8 段「水滴风铃」。下面三段<b>旋律和音色完全一样</b>，只有长度不同——点播放对比，选一个时长告诉我。</p>
+  <div class="note">
+    <b>版权</b>：五声音阶原创旋律，代码现场合成录音，两层版权都干净，上架审核没风险。<br>
+    <b>时长说明</b>：iOS 通知声音上限 30 秒，下面三段都在限制内；持续提醒循环播放时越长越占时间，建议别超过 6 秒。
+  </div>
+
+  <div class="item">
+    <div class="num">8</div>
+    <div class="info">
+      <div class="name">水滴风铃 · 原版<span class="tag">你选中的</span></div>
+      <div class="desc">五声音阶 · 钢琴+和弦+混响 · 2.8 秒<br>清脆柔和，原来的长度</div>
+    </div>
+    <audio controls src="08_原创_水滴风铃.wav"></audio>
+  </div>
+
+  <div class="item pick">
+    <div class="num">9</div>
+    <div class="info">
+      <div class="name">水滴风铃 · 加长</div>
+      <div class="desc">原 motif 两遍 + 一次高音绽放 · 5.3 秒<br>听得出完整起承转合，推荐先听这个</div>
+    </div>
+    <audio controls src="09_原创_水滴风铃_加长.wav"></audio>
+  </div>
+
+  <div class="item">
+    <div class="num">10</div>
+    <div class="info">
+      <div class="name">水滴风铃 · 长版</div>
+      <div class="desc">三段式：起 → 高音变奏 → 回归 · 7.5 秒<br>尾音拖得更长，最舒展</div>
+    </div>
+    <audio controls src="10_原创_水滴风铃_长版.wav"></audio>
+  </div>
+
+  <div class="note" style="margin-top:24px">
+    告诉我选 <b>8 / 9 / 10</b> 就行，我再转 CAF 接进通知和持续提醒两条链路。<br>
+    第一批（1–4）、第二批其他旋律（5–7）的 wav 都还在同目录，需要回听随时说。
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,235 @@
+/* App 名称与通用 */
+"app.name" = "小柴守站";
+
+/* 首页 */
+"home.title" = "小柴守站";
+"home.subtitle" = "快到了？让Hachi叫醒你";
+"home.myDestinations" = "我的目的地";
+"home.add" = "添加";
+"home.addDestination" = "添加目的地";
+"home.guarding" = "个目的地在陪伴中";
+"home.allDay" = "全天提醒";
+
+/* Hachi状态 */
+"mascot.ready" = "Hachi已就绪，\n出发交给你";
+"mascot.riding" = "Hachi陪着你，\n一路陪你到站";
+"mascot.approaching" = "Hachi醒啦！快到站了";
+"mascot.arrived" = "平安到达，Hachi松了口气";
+"badge.ready" = "待命中";
+"badge.riding" = "陪伴中";
+"badge.approaching" = "快到站";
+"badge.arrived" = "已到达";
+"mascot.accessibility" = "Hachi状态：%@";
+
+/* 星期 */
+"weekday.everyday" = "每天";
+"weekday.weekdays" = "工作日";
+"weekday.none" = "未选择";
+"weekday.prefix" = "周";
+
+/* 提醒模式 */
+
+/* 添加页 */
+"mode.strongOnly" = "只提醒一次";
+"mode.strongOnly.sub" = "到达设定距离时提醒一次";
+"add.alertMode.each.desc" = "每次到站都会提醒，离开后再回来还能再响。适合坐地铁来回走。";
+"add.alertMode.once.desc" = "今天只提醒一次，离开再回来也不会重复响。适合只去一趟。";
+"add.alertMode.each" = "每次到站";
+"add.alertMode.once" = "单次提醒";
+"add.alertMode" = "提醒方式";
+"add.title" = "添加目的地";
+"add.editTitle" = "编辑目的地";
+"add.dragMap" = "拖动地图可微调位置";
+"add.searchPlaceholder" = "搜索地点或地址";
+"add.searchNoResult" = "没有找到相关地点";
+"add.name" = "名称";
+"add.namePlaceholder" = "家 / 公司 / 学校";
+"add.icon" = "图标";
+"add.triggerDistance" = "触发距离";
+"add.timeWindow" = "提醒时段";
+"add.onlyInWindow" = "只在设定时段提醒（时段外锁屏不显示）";
+"add.start" = "开始";
+"add.end" = "结束";
+"add.to" = "至";
+"add.repeat" = "重复";
+"add.fallback" = "时间兜底";
+"add.fallback.desc" = "定位信号弱或不可用时，到点也提醒一次";
+"add.minutesEarlier" = "提前";
+"add.minutes" = "分钟";
+"add.save" = "添加目的地";
+"add.saveEdit" = "保存修改";
+"add.unnamed" = "未命名";
+
+/* 设置页 */
+"settings.title" = "设置";
+"settings.alert" = "提醒";
+"settings.vibration" = "震动强度";
+"settings.soundAssist" = "持续响铃";
+"settings.fallback" = "时间兜底";
+"settings.fallback.desc" = "定位暂时失效时，到点仍会提醒";
+"settings.accessibility" = "辅助功能";
+"settings.permissions" = "权限";
+"settings.location" = "定位";
+"settings.notification" = "通知";
+"settings.alwaysLocation" = "开启「始终定位」以启用后台提醒";
+"settings.location.always" = "始终允许";
+"settings.location.inUse" = "仅使用期间";
+"settings.location.off" = "未开启";
+"settings.on" = "已开启";
+"settings.footer" = "完全免费 · 纯本地运行 · 无需账号";
+
+/* 全屏提醒 */
+"alarm.title" = "Hachi叫你该出发了";
+"alarm.close" = "关闭提醒";
+"alarm.getOff" = "快到了，准备到站";
+"alarm.distanceTo" = "距离目的地";
+"alarm.vibrating" = "持续震动中";
+"alarm.vibrate" = "震动";
+"alarm.hint" = "快到站了 · 别睡过头";
+"alarm.snooze" = "5分钟后再提醒";
+"alarm.announcement" = "快到站了，距离目的地 %@ 公里";
+"alarm.accessibility.distance" = "距离目的地 %.1f 公里";
+
+/* 兜底通知 */
+"fallback.title" = "Hachi提醒：该出发了吗？";
+"fallback.body" = "到%@的时间快到了，准备好出发吧";
+
+/* 手表 */
+"watch.title" = "该出发了";
+"watch.distanceTo" = "距离目的地";
+"watch.vibrating" = "持续震动中";
+"watch.gotIt" = "知道了";
+"watch.standby" = "Hachi在等你";
+"watch.standby.sub" = "陪你到站";
+
+/* 灵动岛 */
+"demo.destination" = "示例：望江路站";
+"demo.destination.address" = "上海市黄浦区望江路（演示数据）";
+"add.fallback.willFireAt" = "将在 %@ 提醒一次";
+"add.alertDistance" = "提醒距离";
+"add.alertDistance.hint" = "想早点收到提醒就把距离调大，例如 3km";
+"add.selectedLocation" = "已选位置";
+"add.address.resolving" = "正在获取位置名称…";
+"add.address.hint" = "位置由上方地图决定：拖动地图或搜索地点即可更改，地址会自动更新。";
+"settings.language" = "语言";
+"km" = "km";
+"settings.readabilityMode" = "关怀模式";
+"settings.readabilityMode.on" = "已开启：大字界面、简化操作、点击区域加大";
+"settings.readabilityMode.off" = "已关闭";
+"settings.openHint" = "打开设置";
+"home.editHint" = "轻点两下以编辑";
+"common.on" = "开";
+"common.off" = "关";
+"home.stateHint" = "轻点两下切换状态";
+"add.clearSearch" = "清除搜索";
+"lang.system" = "跟随系统";
+"weekday.label.1" = "一";
+"weekday.label.2" = "二";
+"weekday.label.3" = "三";
+"weekday.label.4" = "四";
+"weekday.label.5" = "五";
+"weekday.label.6" = "六";
+"weekday.label.7" = "日";
+"weekday.separator" = "、";
+"diag.title" = "诊断";
+"diag.open" = "打开诊断面板";
+"diag.footer" = "到站提醒需要这几个环节全部正常。任何一项显示 ❌ 就是问题所在。";
+"diag.destinations" = "我的目的地";
+"diag.destDetail" = "强提醒 %.1f km · 弱提醒 %.1f km";
+"diag.openSettings" = "打开系统设置";
+"diag.reschedule" = "重新排程兜底通知";
+"diag.loc.always" = "始终定位 ✅";
+"diag.loc.whenInUse" = "仅使用期间 ⚠️";
+"diag.loc.denied" = "已拒绝 ❌";
+"diag.loc.restricted" = "受系统限制 ❌";
+"diag.loc.notDetermined" = "未决定 ❌";
+"diag.loc.unknown" = "未知";
+"diag.notif.allowed" = "已允许 ✅";
+"diag.notif.provisional" = "临时允许 ⚠️";
+"diag.notif.ephemeral" = "临时";
+"diag.pos.none" = "尚未拿到定位 ❌";
+"diag.pos.ok" = "已定位（%d 秒前）";
+"diag.live.on" = "运行中（%@）✅";
+"diag.live.off" = "未启动（无目的地或系统禁用）";
+"diag.dest.on" = "已启用";
+"diag.dest.off" = "已停用";
+"diag.pendingNext" = "最近一条触发：%02d:%02d";
+"diag.none" = "—";
+"diag.row.loc" = "定位权限";
+"diag.row.regions" = "已注册围栏";
+"diag.row.notif" = "通知权限";
+"diag.row.pending" = "已排程通知";
+"diag.row.pos" = "实时位置";
+"diag.row.live" = "实时活动";
+"diag.testSection" = "立即测试";
+"diag.testFooter" = "点一下立刻触发一次到站提醒（同一套通知与震动逻辑），不用真的走到目的地。";
+"diag.testNow" = "立即测试到站提醒";
+"diag.testOK" = "已触发 —— 请检查是否震动并弹出横幅";
+"diag.testFail" = "触发失败 —— 请检查上方「通知权限」是否为已允许";
+"diag.testDefaultName" = "测试目的地";
+"diag.regionMismatch" = "围栏数量不符";
+"diag.regionFail.coord" = "坐标无效或超过系统围栏上限";
+"diag.regionFail.perm" = "定位权限不是「始终」，系统不会注册围栏";
+"diag.row.persistent" = "持续提醒";
+"diag.persistent.on" = "响铃中：%@";
+"diag.persistent.off" = "未触发";
+"diag.stopPersistent" = "停止持续提醒";
+"settings.vibrationDesc" = "到站后持续震动，直到你点「知道了」";
+"settings.soundAssistDesc" = "到站后循环播放提示音，直到你点「知道了」。设备静音时仍会出声。";
+"diag.persistent.stopped" = "已手动停止持续提醒";
+"diag.row.sound" = "到站铃声";
+"diag.row.vibration" = "震动强度";
+"diag.sound.on" = "已开启";
+"diag.sound.off" = "已关闭（到站只有震动）";
+"diag.vibration.level" = "%d%%";
+"live.sub.riding" = "柴犬一路陪你到站";
+"live.sub.approaching" = "柴犬抬头了，快到站了";
+"live.sub.arrived" = "平安到达，柴犬松了口气";
+"live.sub.remaining" = "陪你走完这 %@ 公里";
+"diag.previewCard" = "预览锁屏卡片";
+"diag.previewTitle" = "锁屏卡片预览";
+"common.done" = "完成";
+
+"add.fallback.needWindow" = "需先开启提醒时段（兜底提醒按时段结束时间触发）";
+
+/* 关怀模式（大字卡片界面） */
+"care.title" = "关怀模式";
+"care.status" = "当前状态";
+"care.step" = "第 %d 步，共 %d 步";
+"care.next" = "下一步";
+"care.back" = "上一步";
+"care.step.location" = "选位置";
+"care.step.name" = "起名字";
+"care.step.distance" = "多远提醒";
+"care.step.window" = "什么时段";
+"care.window.hint" = "打开后，只在你设定的时间段内提醒；关着就全天都提醒。";
+"care.quick.home" = "家";
+"care.quick.work" = "公司";
+"care.quick.school" = "学校";
+"care.pickDistance" = "距离到站多少公里时提醒？";
+"care.allDay" = "全天提醒";
+"care.onlyWindow" = "只在设定时间提醒";
+"care.switch.on" = "已开";
+"care.switch.off" = "已关";
+"care.switch.hint" = "轻点两下切换";
+"care.window.effectOff" = "当前：全天提醒";
+"care.window.effectOn" = "当前：%@ 提醒";
+"care.repeatDays" = "重复";
+"care.enabled" = "已开启";
+"care.disabled" = "已停用";
+"care.arrived" = "到站了";
+"care.ringSettings" = "响铃与震动";
+"care.ring" = "铃声";
+"care.vibration" = "震动";
+"care.level.weak" = "弱";
+"care.level.mid" = "中";
+"care.level.strong" = "强";
+"care.gotIt" = "知道了";
+"care.later" = "5分钟后再提醒";
+"care.empty" = "还没有目的地";
+"care.emptyHint" = "点下方按钮添加第一个目的地";
+"care.edit" = "编辑目的地";
+"common.delete" = "删除";
+"common.cancel" = "取消";
+"dest.deleteConfirm" = "删除后将不再提醒这个目的地，确定删除吗？";
+"dest.deleteButton" = "删除这个目的地";

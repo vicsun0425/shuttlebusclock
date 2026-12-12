@@ -1,0 +1,235 @@
+/* アプリ名・共通 */
+"app.name" = "Hachi Stop";
+
+/* ホーム */
+"home.title" = "Hachi Stop";
+"home.subtitle" = "もうすぐ？柴犬が起きたらお知らせします";
+"home.myDestinations" = "マイ停留所";
+"home.add" = "追加";
+"home.addDestination" = "停留所を追加";
+"home.guarding" = "件の停留所を一緒に見守り";
+"home.allDay" = "終日通知";
+
+/* Hachiステータス */
+"mascot.ready" = "柴犬は準備OK、\n出発は任せて";
+"mascot.riding" = "Hachiが一緒にいて、\n最後まで一緒";
+"mascot.approaching" = "柴犬が起きた！もうすぐです";
+"mascot.arrived" = "無事に到着、Hachiもひと安心";
+"badge.ready" = "待機中";
+"badge.riding" = "見守り中";
+"badge.approaching" = "まもなく到着";
+"badge.arrived" = "到着済み";
+"mascot.accessibility" = "Hachiの状態：%@";
+
+/* 曜日 */
+"weekday.everyday" = "毎日";
+"weekday.weekdays" = "平日";
+"weekday.none" = "未選択";
+"weekday.prefix" = "";
+
+/* 通知モード */
+
+/* 追加画面 */
+"mode.strongOnly" = "一度だけ通知";
+"mode.strongOnly.sub" = "設定した距離で一度だけ通知します";
+"add.alertMode.each.desc" = "到着するたびに通知します。離れて戻っても再度通知します。地下鉄の往復に。";
+"add.alertMode.once.desc" = "今日は1回だけ通知します。離れて戻ってもう一度は鳴りません。片道の移動に。";
+"add.alertMode.each" = "毎回通知";
+"add.alertMode.once" = "1回のみ";
+"add.alertMode" = "通知方法";
+"add.title" = "停留所を追加";
+"add.editTitle" = "停留所を編集";
+"add.dragMap" = "地図を動かして位置を微調整";
+"add.searchPlaceholder" = "場所や住所を検索";
+"add.searchNoResult" = "該当する場所がありません";
+"add.name" = "名前";
+"add.namePlaceholder" = "家 / 会社 / 学校";
+"add.icon" = "アイコン";
+"add.triggerDistance" = "通知距離";
+"add.timeWindow" = "通知時間帯";
+"add.onlyInWindow" = "この時間帯のみ通知（時間外はロック画面に非表示）";
+"add.start" = "開始";
+"add.end" = "終了";
+"add.to" = "～";
+"add.repeat" = "繰り返し";
+"add.fallback" = "時間フォールバック";
+"add.fallback.desc" = "位置情報が弱い／取得できない場合も、予定時刻に一度お知らせします";
+"add.minutesEarlier" = "前";
+"add.minutes" = "分";
+"add.save" = "停留所を追加";
+"add.saveEdit" = "変更を保存";
+"add.unnamed" = "名称未設定";
+
+/* 設定 */
+"settings.title" = "設定";
+"settings.alert" = "通知";
+"settings.vibration" = "バイブの強さ";
+"settings.soundAssist" = "連続着信";
+"settings.fallback" = "時間フォールバック";
+"settings.fallback.desc" = "位置情報が一時的に取得できない場合も、予定時刻にお知らせします";
+"settings.accessibility" = "アクセシビリティ";
+"settings.permissions" = "権限";
+"settings.location" = "位置情報";
+"settings.notification" = "通知";
+"settings.alwaysLocation" = "バックグラウンド通知のため「常に」を許可";
+"settings.location.always" = "常に許可";
+"settings.location.inUse" = "使用中のみ";
+"settings.location.off" = "オフ";
+"settings.on" = "オン";
+"settings.footer" = "完全無料・すべてローカル・アカウント不要";
+
+/* 全画面通知 */
+"alarm.title" = "柴犬：そろそろ出発です";
+"alarm.close" = "通知を閉じる";
+"alarm.getOff" = "もうすぐ到着です";
+"alarm.distanceTo" = "目的地まで";
+"alarm.vibrating" = "バイブ継続中";
+"alarm.vibrate" = "バイブ";
+"alarm.hint" = "もうすぐ · 寝過ごさないで";
+"alarm.snooze" = "5分後に再通知";
+"alarm.announcement" = "もうすぐです。目的地まで %@ km";
+"alarm.accessibility.distance" = "目的地まで %.1f キロ";
+
+/* フォールバック通知 */
+"fallback.title" = "柴犬：そろそろ出発？";
+"fallback.body" = "%@ への到着が近づいています。出発の準備を";
+
+/* Watch */
+"watch.title" = "そろそろ出発";
+"watch.distanceTo" = "目的地まで";
+"watch.vibrating" = "バイブ中";
+"watch.gotIt" = "わかった";
+"watch.standby" = "Hachiが待ってるよ";
+"watch.standby.sub" = "最後まで一緒にいるよ";
+
+/* Live Activity */
+"demo.destination" = "サンプル：川沿駅";
+"demo.destination.address" = "上海市黄浦区王江路（デモデータ）";
+"add.fallback.willFireAt" = "%@ に一度お知らせします";
+"add.alertDistance" = "通知距離";
+"add.alertDistance.hint" = "早めに通知想让距离を大きく、例えば 3km";
+"add.selectedLocation" = "選択した場所";
+"add.address.resolving" = "場所を取得中…";
+"add.address.hint" = "場所は上の地図で決まります。地図をドラッグするか場所を検索すると、住所が自動で更新されます。";
+"settings.language" = "言語";
+"km" = "km";
+"settings.readabilityMode" = "ケアモード";
+"settings.readabilityMode.on" = "オン：大きな文字の画面・操作を簡略化・タップ領域拡大";
+"settings.readabilityMode.off" = "オフ";
+"settings.openHint" = "設定を開く";
+"home.editHint" = "ダブルタップで編集";
+"common.on" = "オン";
+"common.off" = "オフ";
+"home.stateHint" = "ダブルタップで状態を切り替え";
+"add.clearSearch" = "検索をクリア";
+"lang.system" = "システムに従う";
+"weekday.label.1" = "月";
+"weekday.label.2" = "火";
+"weekday.label.3" = "水";
+"weekday.label.4" = "木";
+"weekday.label.5" = "金";
+"weekday.label.6" = "土";
+"weekday.label.7" = "日";
+"weekday.separator" = "、";
+"diag.title" = "診断";
+"diag.open" = "診断パネルを開く";
+"diag.footer" = "到着アラートは下のすべてが正常である必要があります。❌ の項目が問題箇所です。";
+"diag.destinations" = "目的地";
+"diag.destDetail" = "強 %.1f km · 弱 %.1f km";
+"diag.openSettings" = "設定を開く";
+"diag.reschedule" = "予備通知を再予約";
+"diag.loc.always" = "常に許可 ✅";
+"diag.loc.whenInUse" = "使用中のみ ⚠️";
+"diag.loc.denied" = "拒否 ❌";
+"diag.loc.restricted" = "制限 ❌";
+"diag.loc.notDetermined" = "未決定 ❌";
+"diag.loc.unknown" = "不明";
+"diag.notif.allowed" = "許可済み ✅";
+"diag.notif.provisional" = "暫定 ⚠️";
+"diag.notif.ephemeral" = "一時";
+"diag.pos.none" = "未取得 ❌";
+"diag.pos.ok" = "取得済み（%d 秒前）";
+"diag.live.on" = "動作中（%@）✅";
+"diag.live.off" = "未起動（目的地なし or 無効）";
+"diag.dest.on" = "有効";
+"diag.dest.off" = "無効";
+"diag.pendingNext" = "次回: %02d:%02d";
+"diag.none" = "—";
+"diag.row.loc" = "位置情報の許可";
+"diag.row.regions" = "登録済みのジオフェンス";
+"diag.row.notif" = "通知の許可";
+"diag.row.pending" = "予約済みの通知";
+"diag.row.pos" = "現在地";
+"diag.row.live" = "ライブアクティビティ";
+"diag.testSection" = "今すぐテスト";
+"diag.testFooter" = "到着アラートを即座に発火します（同じ通知・振動の経路）。実際に訪れる必要はありません。";
+"diag.testNow" = "到着アラートをテスト";
+"diag.testOK" = "発火しました — 振動とバ横幅を確認してください";
+"diag.testFail" = "発火失敗 — 上記の「通知の許可」が許可されているか確認してください";
+"diag.testDefaultName" = "テスト目的地";
+"diag.regionMismatch" = "ジオフェンス数不一致";
+"diag.regionFail.coord" = "座標が無効または上限超過";
+"diag.regionFail.perm" = "位置情報が「常に」ではないため登録されません";
+"diag.row.persistent" = "持続アラート";
+"diag.persistent.on" = "鳴)中: %@";
+"diag.persistent.off" = "停止中";
+"diag.stopPersistent" = "持続アラートを停止";
+"settings.vibrationDesc" = "到着後、「了解」をタップするまで振動を続けます";
+"settings.soundAssistDesc" = "到着後、「了解」をタップするまで警告音を繰り返し再生します。消音中も再生されます。";
+"diag.persistent.stopped" = "持続アラートを手動停止しました";
+"diag.row.sound" = "到着音";
+"diag.row.vibration" = "振動の強さ";
+"diag.sound.on" = "オン";
+"diag.sound.off" = "オフ（到着時は振動のみ）";
+"diag.vibration.level" = "%d%%";
+"live.sub.riding" = "柴犬が最後まで一緒にいるよ";
+"live.sub.approaching" = "柴犬が顔を上げ、もうすぐです";
+"live.sub.arrived" = "無事到着、柴犬もひと息";
+"live.sub.remaining" = "あと %@ km。一緒だね";
+"diag.previewCard" = "ロック画面のカードを見る";
+"diag.previewTitle" = "ロック画面カード プレビュー";
+"common.done" = "完了";
+
+"add.fallback.needWindow" = "まず時間帯を有効にしてください（フォールバックは時間帯の終了時刻を基準に鳴ります）";
+
+/* ケアモード（大きなカード表示） */
+"care.title" = "ケアモード";
+"care.status" = "現在の状態";
+"care.step" = "ステップ %d / %d";
+"care.next" = "次へ";
+"care.back" = "戻る";
+"care.step.location" = "場所を選ぶ";
+"care.step.name" = "名前をつける";
+"care.step.distance" = "通知距離";
+"care.step.window" = "時間帯";
+"care.window.hint" = "オンにすると設定した時間だけ通知します。オフなら一日中通知します。";
+"care.quick.home" = "自宅";
+"care.quick.work" = "職場";
+"care.quick.school" = "学校";
+"care.pickDistance" = "何キロ手前で通知しますか？";
+"care.allDay" = "終日";
+"care.onlyWindow" = "設定した時間だけ通知";
+"care.switch.on" = "オン";
+"care.switch.off" = "オフ";
+"care.switch.hint" = "ダブルタップで切り替え";
+"care.window.effectOff" = "現在：終日通知";
+"care.window.effectOn" = "現在：%@ のみ";
+"care.repeatDays" = "繰り返し";
+"care.enabled" = "オン";
+"care.disabled" = "オフ";
+"care.arrived" = "到着しました";
+"care.ringSettings" = "音とバイブレーション";
+"care.ring" = "音";
+"care.vibration" = "バイブレーション";
+"care.level.weak" = "弱";
+"care.level.mid" = "中";
+"care.level.strong" = "強";
+"care.gotIt" = "わかった";
+"care.later" = "5分後に再通知";
+"care.empty" = "目的地がありません";
+"care.emptyHint" = "下のボタンで最初の目的地を追加";
+"care.edit" = "目的地を編集";
+"common.delete" = "削除";
+"common.cancel" = "キャンセル";
+"dest.deleteConfirm" = "削除するとこの目的地の通知は停止します。削除しますか？";
+"dest.deleteButton" = "この目的地を削除";

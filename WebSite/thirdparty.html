@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>第三方信息收集清单 · 小柴守站</title>
+<meta name="description" content="小柴守站的第三方信息收集清单。本 App 不集成任何第三方 SDK，不收集、不上传、不共享任何个人信息。">
+<meta name="theme-color" content="#0E1116" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="/"><img src="assets/icon.svg" alt="">小柴守站</a>
+    <div class="nav-links">
+      <a href="/">首页</a>
+      <a href="/faq">常见问题</a>
+      <a href="/privacy">隐私政策</a>
+      <a href="/terms">用户协议</a>
+    </div>
+  </div>
+</nav>
+
+<main class="doc">
+  <h1>第三方信息收集清单</h1>
+  <div class="doc-meta">
+    更新日期：2026 年 12 月 1 日<br>
+    适用版本：小柴守站 / Hachi守站 V1.0 及以后<br>
+    开发者：Vic Sun（vic.sun@outlook.com）
+  </div>
+
+  <div class="doc-note">
+    <strong>结论：没有需要列出的第三方。</strong><br>
+    小柴守站<strong>不集成任何第三方 SDK</strong>，不使用任何第三方数据分析、广告、追踪、
+    崩溃上报或社交登录服务。因此本清单为<strong>空清单</strong>。
+  </div>
+
+  <div class="doc-toc">
+    <p>目录</p>
+    <ol>
+      <li><a href="#s1">清单说明</a></li>
+      <li><a href="#s2">第三方 SDK 清单</a></li>
+      <li><a href="#s3">第三方服务清单</a></li>
+      <li><a href="#s4">Apple 系统框架的使用情况</a></li>
+      <li><a href="#s5">唯一的网络请求</a></li>
+      <li><a href="#s6">如何自行验证</a></li>
+      <li><a href="#s7">清单变更</a></li>
+    </ol>
+  </div>
+
+  <h2 id="s1">1. 清单说明</h2>
+  <p>本清单依据 App Store Connect「App 隐私」问卷的要求编制，用来说明本 App 是否使用了第三方服务，以及这些服务是否会收集用户信息。</p>
+  <p>我们采用<strong>空清单</strong>，前提是：</p>
+  <ul>
+    <li>项目文件中不引入任何第三方软件包（无 SPM / CocoaPods / Carthage 依赖）</li>
+    <li>不嵌入任何第三方统计或广告 SDK</li>
+    <li>不集成任何第三方登录或支付服务</li>
+    <li>开发者个人邮箱仅用于接收用户主动发起的联系，<strong>不用于收集信息</strong></li>
+  </ul>
+
+  <h2 id="s2">2. 第三方 SDK 清单</h2>
+  <p><strong>无。</strong></p>
+  <table class="doc-table">
+    <thead>
+      <tr><th>SDK / 第三方组件</th><th>用途</th><th>收集的信息</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td colspan="3" style="text-align:center;padding:22px;">
+          <strong>（空）</strong><br>
+          <span style="font-size:13px;">本 App 未集成任何第三方 SDK</span>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>已明确排除的服务类别</h3>
+  <p>为避免误解，我们特别说明以下常见类别<strong>均未使用</strong>：</p>
+  <ul>
+    <li><strong>广告</strong> —— 无 Google AdMob、Unity Ads、AppLovin、穿山甲、优量汇等</li>
+    <li><strong>行为分析</strong> —— 无 Firebase Analytics、友盟 +、GrowingIO、神策、TalkingData 等</li>
+    <li><strong>崩溃与性能监控</strong> —— 无 Sentry、Bugsnag、Firebase Crashlytics 等</li>
+    <li><strong>用户追踪</strong> —— 未请求 App Tracking Transparency 授权，不使用 IDFA，不使用 AppsFlyer、Adjust 等归因 SDK</li>
+    <li><strong>第三方登录</strong> —— 无微信、QQ、Apple 登录、Firebase Auth 等</li>
+    <li><strong>第三方支付</strong> —— App 免费，无任何内购或支付集成</li>
+    <li><strong>地图</strong> —— 不使用高德、百度、Mapbox、Google Maps SDK；目的地选择使用系统自带的 MapKit</li>
+    <li><strong>推送</strong> —— 仅使用 Apple 原生 UserNotifications（本地通知），不接入极光、友盟推送等第三方推送</li>
+    <li><strong>社交分享</strong> —— 无微信、微博、Twitter SDK</li>
+  </ul>
+
+  <h2 id="s3">3. 第三方服务清单</h2>
+  <p><strong>无。</strong>开发者不运营任何服务器、不提供任何在线账户系统、不做任何数据接收与处理。</p>
+
+  <h3>开发者直接收集的信息</h3>
+  <p><strong>无。</strong>开发者不收集任何用户信息。</p>
+  <table class="doc-table">
+    <thead>
+      <tr><th>信息类型</th><th>是否收集</th><th>说明</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>姓名 / 邮箱 / 电话</td><td>否</td><td>无账号体系，不存在注册流程</td></tr>
+      <tr><td>位置数据</td><td>否</td><td>仅在设备本地计算距离，不上传</td></tr>
+      <tr><td>设备标识符</td><td>否</td><td>不使用 IDFA / IDFV 做追踪</td></tr>
+      <tr><td>使用行为数据</td><td>否</td><td>无分析 SDK，无埋点上报</td></tr>
+      <tr><td>诊断与崩溃信息</td><td>否</td><td>无崩溃上报服务</td></tr>
+      <tr><td>目的地与提醒设置</td><td>否</td><td>仅存于设备本地（SwiftData）</td></tr>
+    </tbody>
+  </table>
+  <p><strong>关于联系邮箱：</strong>vic.sun@outlook.com 仅用于<strong>接收你主动发送的邮件</strong>。
+  我们不会将其用于群发、营销或添加至任何邮件列表，也不会与任何第三方共享。
+  如果你不给我们发邮件，我们不会知道你的存在。</p>
+
+  <h2 id="s4">4. Apple 系统框架的使用情况</h2>
+  <p>本 App 使用以下 Apple 提供的系统框架。这些<strong>不属于第三方 SDK</strong>，且其行为受 Apple 自己的隐私政策约束（详见 <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple 隐私政策</a>）：</p>
+
+  <table class="doc-table">
+    <thead>
+      <tr><th>系统框架</th><th>用途</th><th>数据流向</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>CoreLocation</td>
+        <td>定位与地理围栏</td>
+        <td>位置由系统提供 → <strong>仅在你的设备上处理</strong>，不经过开发者</td>
+      </tr>
+      <tr>
+        <td>MapKit</td>
+        <td>选择目的地时的地图展示</td>
+        <td>使用 Apple 系统地图数据，无第三方地图 SDK</td>
+      </tr>
+      <tr>
+        <td>UserNotifications</td>
+        <td>本地通知提醒</td>
+        <td>通知在本机调度与展示，不经任何推送服务</td>
+      </tr>
+      <tr>
+        <td>ActivityKit</td>
+        <td>锁屏实时活动、灵动岛</td>
+        <td>内容由系统渲染，不上传</td>
+      </tr>
+      <tr>
+        <td>WatchConnectivity</td>
+        <td>与 Apple Watch 同步</td>
+        <td>点对点设备间通信（近场或 Apple 加密中继），不经过开发者服务器</td>
+      </tr>
+      <tr>
+        <td>AVFoundation</td>
+        <td>到站提示音播放</td>
+        <td>本地音频播放</td>
+      </tr>
+      <tr>
+        <td>SwiftData / UserDefaults</td>
+        <td>本地数据持久化</td>
+        <td>仅写入设备本地存储</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 id="s5">5. 唯一的网络请求</h2>
+  <p>App 内唯一的网络请求发生在你<strong>主动点击「检查更新」</strong>时：</p>
+  <pre style="background:var(--bg-soft);border:1px solid var(--card-stroke);border-radius:var(--radius-sm);padding:14px 16px;overflow-x:auto;font-size:13px;color:var(--text-2);margin:14px 0;">https://itunes.apple.com/lookup?bundleId=com.vic.xiaochai.guard</pre>
+  <p>接收方为 Apple Inc.，请求内容仅为 App 的公开 Bundle ID，用于查询最新版本号与商店链接。开发者无法读取或留存该请求的任何数据。详见 <a href="privacy.html#s6">《隐私政策》第 6 节</a>。</p>
+
+  <h2 id="s6">6. 如何自行验证</h2>
+  <p>我们认为隐私承诺应当可被验证，而不只是被声称。你可以自行核对：</p>
+  <ul>
+    <li><strong>检查网络活动</strong> —— 正常使用 App（不点击「检查更新」）时，开启 Airplane Mode 或观察网络监控，所有功能应完全正常，因为没有任何数据需要联网</li>
+    <li><strong>检查依赖</strong> —— App 的 Xcode 工程中不含任何第三方软件包依赖</li>
+    <li><strong>检查权限弹窗</strong> —— 首次使用时只会请求定位与通知，不会出现任何第三方 SDK 的授权提示</li>
+    <li><strong>检查设备存储</strong> —— 卸载 App 后，App 私有目录被一并删除，不会在设备上留下可关联到你的副本</li>
+  </ul>
+
+  <h2 id="s7">7. 清单变更</h2>
+  <p>如果未来本 App 引入了任何第三方服务或新增了联网功能，我们将<strong>先更新本清单与隐私政策</strong>，并在 App 内提示用户，然后再发布相应版本。</p>
+  <p>同样地，如果你发现本清单与 App 的实际行为不符，欢迎邮件联系我们核查：<a href="mailto:vic.sun@outlook.com?subject=第三方清单核查">vic.sun@outlook.com</a></p>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-copy">
+      © 2026 小柴守站 · Hachi守站<br>
+      <a href="mailto:vic.sun@outlook.com">vic.sun@outlook.com</a>
+    </div>
+    <div class="footer-links">
+      <a href="/">首页</a>
+      <a href="/faq">常见问题</a>
+      <a href="/privacy">隐私政策</a>
+      <a href="/terms">用户协议</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
