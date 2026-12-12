@@ -36,3 +36,6 @@ Pods/
 # 临时文件
 *.tmp
 *.log
+
+# GitHub 旧仓库镜像备份（仅本地保留）
+_github_backup/
